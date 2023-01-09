@@ -1,3 +1,5 @@
+[Main page](https://github.com/uic-ric/workshop-data/wiki)
+
 # Workshop days
 
 1. Mon Aug 1 : Introduction to R
