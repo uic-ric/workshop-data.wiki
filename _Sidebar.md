@@ -5,7 +5,7 @@
 
 ## Winter-Spring Workshops
 * [Workshop days](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#workshop-days)
-* [Prerequisites](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#prerequisites)
+* [Workshop prerequisites](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#prerequisites)
 * [Venue(s)](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#venues)
 * [Desktop/laptop requirements](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#desktoplaptop-requirements)
 * [Pre-workshop tasks](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#things-to-install-prior-to-the-workshop)
