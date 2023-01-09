@@ -1,15 +1,3 @@
-# Desktop/Laptop Requirements
-
-Laptop/desktop computer with at least 4GB RAM. Windows, Mac, or Linux, and high-speed Internet connection.
-
-## External display
-
-If you have access to an external display, we recommend that you setup your laptop with an external display and extend your desktop so that you can have separate screens for the online workshop and your work, i.e. RStudio or SSH client. Please note. If you do NOT have an external display, you will still be able to fully participate in the workshop. Having an external display is NOT a requirement for the workshop.  The following URLs have instructions for setting up a dual display for different operating systems.
-
-* Window 10: https://support.microsoft.com/en-us/help/4340331/windows-10-set-up-dual-monitors
-* Windows 7: https://support.microsoft.com/en-us/help/976064/guided-help-dual-monitor-setup-is-easy-in-windows-7
-* macOS: https://support.apple.com/guide/mac-help/use-multiple-displays-mchl7c7ebe08/m​ac
-
 # General guidelines for using Zoom
 
 On the day of the workshop, all members of the Research Informatics Core will be logged-in as co-hosts for the Zoom event and any one of us will be available to answer questions or provide assistance during the exercises.   The members of RIC will be in communication with each other during the entirety of the workshop and will be able to coordinate assistance to any attendees in need.
@@ -40,3 +28,11 @@ After you have “raised your hand” be sure to open the Chat panel as a paneli
 * Providing Feedback. If you find that the pace of instruction is to too fast or too slow, you can use the feedback buttons on the bottom of the participants window. Use “go slower” if you think the pace is too fast and use “go faster” if you think the pace of instruction is too slow.
 
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/Zoom_feedback.jpg|width=400px]]
+
+# External display
+
+If you have access to an external display, we recommend that you setup your laptop with an external display and extend your desktop so that you can have separate screens for the online workshop and your work, i.e. RStudio or SSH client. Please note. If you do NOT have an external display, you will still be able to fully participate in the workshop. Having an external display is NOT a requirement for the workshop.  The following URLs have instructions for setting up a dual display for different operating systems.
+
+* Window 10: https://support.microsoft.com/en-us/help/4340331/windows-10-set-up-dual-monitors
+* Windows 7: https://support.microsoft.com/en-us/help/976064/guided-help-dual-monitor-setup-is-easy-in-windows-7
+* macOS: https://support.apple.com/guide/mac-help/use-multiple-displays-mchl7c7ebe08/m​ac
