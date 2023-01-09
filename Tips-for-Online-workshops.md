@@ -15,7 +15,7 @@ In further preparation for the online workshop, please download and install the 
 
 If you already have Zoom installed on your computer, be sure to update Zoom prior to Wednesday, July 28th. To update the Zoom application, open the application and then click on the icon for your user profile (this would have your initials).  In the menu that appears, select “Check for Updates”.  Follow the dialogs to update your Zoom application, if an update is needed.
 
-If you have any questions please contact us at [mailto:cribioinfo@uic.edu cribioinfo@uic.edu].
+If you have any questions please contact us at [cribioinfo@uic.edu](mailto:cribioinfo@uic.edu).
 
 ## Tips for using Zoom
 
