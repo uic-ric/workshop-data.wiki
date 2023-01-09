@@ -4,7 +4,7 @@
 * [[Tutorials]]
 * [[Software links]]
 
-## Winter-Spring Workshops
+## [[Winter-Spring]] Workshops
 * [Workshop days](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#workshop-days)
 * [Workshop prerequisites](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#prerequisites)
 * [Venue(s)](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#venues)
@@ -16,7 +16,7 @@
   * [Single Cell RNA-seq](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#single-cell-rna-seq)
   * [Pathway Analysis](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#pathway-analysis)
 
-## Summer Workshops
+## [[Summer]] Workshops
 * [Workshop days](https://github.com/uic-ric/workshop-data/wiki/Summer#workshop-days)
 * [Workshop prerequisites](https://github.com/uic-ric/workshop-data/wiki/Summer#prerequisites)
 * [Venue(s)](https://github.com/uic-ric/workshop-data/wiki/Summer#venues)
