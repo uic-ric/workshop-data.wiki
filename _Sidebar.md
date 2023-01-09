@@ -1,4 +1,5 @@
 ## General details
+* [[Tips for Online workshops]]
 * [Cheatsheets](https://github.com/uic-ric/workshop-data/wiki#cheatsheets)
 * [[Tutorials]]
 * [[Software links]]
