@@ -1,3 +1,5 @@
+[To main page](https://github.com/uic-ric/workshop-data/wiki)
+
 # General guidelines for using Zoom
 
 On the day of the workshop, all members of the Research Informatics Core will be logged-in as co-hosts for the Zoom event and any one of us will be available to answer questions or provide assistance during the exercises.   The members of RIC will be in communication with each other during the entirety of the workshop and will be able to coordinate assistance to any attendees in need.
