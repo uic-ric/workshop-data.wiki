@@ -19,3 +19,5 @@ https://uofi.box.com/v/ricworkshops-cheatsheets
 We have also prepared tutorial videos describing, e.g., using SFTP clients to download data from a server. These may be useful to review prior to the workshops, in particular the Linux/HPC day, and may serve as a reference after the workshops as well. You can find a listing of these tutorials here:
 
 [[Tutorials]]
+
+[[Software links]]
