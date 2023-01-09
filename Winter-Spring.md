@@ -16,7 +16,7 @@
 
 ## Venue(s)
 
-* **INPERSON**. Molecular Biology Research Building (MBRB), Rm 1009. NOTE: Light refreshments and lunch will be provided to in-person participants
+* **IN PERSON**. Molecular Biology Research Building (MBRB), Rm 1009. NOTE: Light refreshments and lunch will be provided to in-person participants
 * **ONLINE**.  NOTE: Details, i.e. URL and access codes, for the online workshop will be provided approximately 1 week before each workshop day.
 
 **Food:**  Light refreshments and lunch will be provided to in-person participants.  We recommended coming in at least 15 minutes early. Refreshments will be served starting 8.30 AM.  No food and drinks are allowed in the instruction room - so please come early.
