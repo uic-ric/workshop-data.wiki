@@ -1,6 +1,8 @@
 [Main page](https://github.com/uic-ric/workshop-data/wiki)
 
-# Workshop days
+# General Information
+
+## Workshop days
 
 1. Mon Aug 1 : Introduction to R
 2. Tue Aug 2 : Introduction to Linux/HPC
