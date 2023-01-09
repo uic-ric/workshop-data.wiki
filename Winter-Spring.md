@@ -8,11 +8,11 @@
 4.  Wed Mar 01: Single Cell RNA-seq
 5.  Wed Mar 08: Pathway Analysis
 
-## Pre-requisites
+## Prerequisites
 
 "_Advanced Topics in R_", "_Advanced Statistics in edgeR_", "_Advanced Statistics in edgeR_", "_Single Cell RNA-seq_" and "_Pathway Analysis_" workshop days assume knowledge and skills that will be covered in the **Introduction to R workshop**. _**Registration for the pre-requisite day is strongly recommended**_ unless the attendee is confident in their abilities, or has attended an RIC Introduction to R workshop in the past.
 
-**_If an attendee opts out of pre-requisite workshop day(s), they assume full responsibility for the level of skill required for the later workshop days. No refunds, discounts, or supplementary lessons will be given._**
+**_If an attendee opts out of prerequisite workshop day(s), they assume full responsibility for the level of skill required for the later workshop days. No refunds, discounts, or supplementary lessons will be given._**
 
 ## Venue(s)
 
