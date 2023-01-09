@@ -25,7 +25,7 @@
 
 **Time:** Sessions begin promptly at 9 am and end at 4:45 pm. 
 
-**Zoom Registration:** _**For ONLINE participants only**_. You will have to register for each workshop separately. Zoom registration details will be sent to all the attendees prior to the workshop.
+**Zoom Registration:** _**For ONLINE participants only**_. You will have to register for each workshop separately. Zoom registration details will be sent to all the attendees prior to the workshop. Also, be sure to read our [Tips for Online workshops](https://github.com/uic-ric/workshop-data/wiki/Tips-for-Online-workshops).
 
 If you have any questions please contact us at cribioinfo@uic.edu.
 
