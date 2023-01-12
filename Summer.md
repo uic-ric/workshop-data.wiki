@@ -1,4 +1,4 @@
-[Main page](https://github.com/uic-ric/workshop-data/wiki)
+[To main Workshop wiki](https://github.com/uic-ric/workshop-data/wiki)
 
 # General Information
 
