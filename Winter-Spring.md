@@ -19,7 +19,7 @@
 ## Venue(s)
 
 * **IN PERSON**. Molecular Biology Research Building (MBRB) at 900 S. Ashland Ave., Rm 1009. NOTE: Light refreshments and lunch will be provided to in-person participants. _Note for non-UIC registrants:_ The closest public parking lot is the Paulina street garage, 915 S Paulina. The Pink line Polk stop is also nearby.
-* **ONLINE**.  NOTE: Details, i.e. URL and access codes, for the online workshop will be provided approximately 1 week before each workshop day.
+* **ONLINE**.  Details, i.e. URL and access codes, for the online workshop will be provided approximately 1 week before each workshop day.
 
 **Food:**  Light refreshments and lunch will be provided to in-person participants.  We recommended coming in at least 15 minutes early. Refreshments will be served starting 8.30 AM.  No food and drinks are allowed in the instruction room - so please come early.
 
