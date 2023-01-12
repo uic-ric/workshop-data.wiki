@@ -1,4 +1,4 @@
-## Workshop [General details](https://github.com/uic-ric/workshop-data/wiki)
+## Workshop [general details](https://github.com/uic-ric/workshop-data/wiki)
 * [[Tips for Online workshops]]
 * [Cheatsheets](https://github.com/uic-ric/workshop-data/wiki#cheatsheets)
 * [[Tutorials]]
