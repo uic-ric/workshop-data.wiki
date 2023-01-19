@@ -1,6 +1,6 @@
 ## [Workshop general details](https://github.com/uic-ric/workshop-data/wiki)
 * [[Tips for Online workshops]]
-* [Cheatsheets](https://github.com/uic-ric/workshop-data/wiki#cheatsheets)
+* [Cheatsheets](https://uofi.box.com/v/ricworkshops-cheatsheets)
 * [[Tutorials]]
 * [[Software links]]
 
