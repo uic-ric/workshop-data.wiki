@@ -81,7 +81,7 @@ https://www.xquartz.org
 
 Install R, Rstudio, Rtools, instruction can be found under  "Introduction to R".
 
-In addition to the above requirements, we also recommend that you install the R packages "ggplot2", "doBy", "reshape2", "readxl",  and "xlsx") prior to the workshop day. If you have already installed these packages, there is no need to install them again.
+In addition to the above requirements, we also recommend that you install the R packages "ggplot2", "doBy", "reshape2", "readxl",  and "openxlsx") prior to the workshop day. If you have already installed these packages, there is no need to install them again.
 
 To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to `Update all/some/none [a/s/n]:` respond with ``n``.
 
@@ -90,7 +90,7 @@ install.packages('ggplot2')
 install.packages('doBy')
 install.packages('reshape2')
 install.packages('readxl')
-install.packages('xlsx')
+install.packages('openxlsx')
 ```
 
 After installation, try to load each package to confirm that the installation was successful.
@@ -100,7 +100,7 @@ library(ggplot2)
 library(doBy)
 library(reshape2)
 library(readxl)
-library(xlsx)
+library(openxlsx)
 ```
 
 ## Advanced Statistics in edgeR
