@@ -178,8 +178,28 @@ install.packages('Seurat')
 BiocManager::install("ComplexHeatmap", update=F)
 BiocManager::install("monocle", update=F)
 ```
+5. Install CytoTRACE, which is from a custom repository. **This is optional**, but we include a take-home exercise using CytoTRACE if you would like to try it:
 
-5. Try to load each package to confirm that the installation was successful.
+* Download the CytoTRACE installation source from https://cytotrace.stanford.edu/. For the latest version go to the CytoTRACE website and then click on Install R Package in the sidebar menu.
+* Execute the following commands in R. Modify the PATH/TO/DOWNLOAD to reflect the directory where you download the CytoTRACE installation package. You may need to install the `devtools` R package also.
+
+```R
+if ( ! requireNamespace("devtools"))
+   install.packages("devtools")
+
+devtools::install_local("PATH/TO/DOWNLOAD/CytoTRACE_0.3.3.tar.gz")
+```
+
+NOTE: If CytoTRACE could not be installed because `ERROR: dependency 'sva' is not available for package 'CytoTRACE'`, install “sva” using BiocManager.
+
+```R
+BiocManager::install("sva", update=F)
+```
+
+Note that when you load the CytoTRACE library there may be additional warnings that Python packages `scanoramaCT` and `numpy` are required for analyzing across multiple batches. For our purposes we do not need this functionality and these warnings can be ignored. Refer to the CytoTRACE documentation for more details (https://cytotrace.stanford.edu/).
+
+
+6. Try to load each package to confirm that the installation was successful.
 
 ```R
 library(Seurat)
@@ -189,6 +209,7 @@ library(fossil)
 library(ComplexHeatmap)
 library(monocle)
 library(ggplot2)
+library(CytoTRACE)
 ```
 
 ## Pathway Analysis
