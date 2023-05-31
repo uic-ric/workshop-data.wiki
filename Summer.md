@@ -150,10 +150,10 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
   install.packages("BiocManager")
 ```
 
-2.  Install edgeR, ComplexHeatmap and biomartRT from Bioconductor
+2.  Install edgeR, ComplexHeatmap and biomformat from Bioconductor
 
 ```R
-BiocManager::install(c("edgeR", "ComplexHeatmap","biomaRt"), update=F)
+BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat"), update=F)
 ```
 
 3. Install vegan from CRAN.
@@ -167,6 +167,6 @@ install.packages("vegan")
 ```R 
 library(edgeR)
 library(ComplexHeatmap)
-library(biomaRt)
+library(biomformat)
 library(vegan)
 ```
