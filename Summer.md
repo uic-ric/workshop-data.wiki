@@ -3,12 +3,11 @@
 # General Information
 
 ## Workshop days
-
-1. Mon Aug 1 : Introduction to R
-2. Tue Aug 2 : Introduction to Linux/HPC
-3. Wed Aug 3 : Introduction to RNA-Seq
-4. Thur Aug 4: Introduction to NGS
-5. Fri Aug 5 : Introduction to Metagenomics
+1. Day 1 : Introduction to R 
+2. Day 2 : Introduction to Linux/HPC
+3. Day 3 : Introduction to RNA-Seq (prerequisite: R and Linux/HPC)
+4. Day 4 : Introduction to NGS (prerequisite: Linux/HPC)
+5. Day 5 : Introduction to Metagenomics (prerequisite: R)
 
 ## Prerequisites
 
