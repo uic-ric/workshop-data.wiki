@@ -3,11 +3,11 @@
 # General Information
 
 ## Workshop days
-1. Day 1 : Introduction to R 
-2. Day 2 : Introduction to Linux/HPC
-3. Day 3 : Introduction to RNA-Seq (prerequisite: R and Linux/HPC)
-4. Day 4 : Introduction to NGS (prerequisite: Linux/HPC)
-5. Day 5 : Introduction to Metagenomics (prerequisite: R)
+1. Introduction to R 
+2. Introduction to Linux/HPC
+3. Introduction to RNA-Seq (prerequisite: R and Linux/HPC)
+4. Introduction to NGS (prerequisite: Linux/HPC)
+5. Introduction to Metagenomics (prerequisite: R)
 
 ## Prerequisites
 
