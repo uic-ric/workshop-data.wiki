@@ -4,11 +4,11 @@
 
 ## Workshop days
 
-1.  Wed Feb 08: Introduction to R
-2.  Wed Feb 15: Advanced Topics in R
-3.  Tues Feb 23: Advanced Statistics in edgeR
-4.  Wed Mar 01: Single Cell RNA-seq
-5.  Wed Mar 08: Pathway Analysis
+1.  Introduction to R
+2.  Advanced Topics in R
+3.  Advanced Statistics in edgeR
+4.  Single Cell RNA-seq
+5.  Pathway Analysis
 
 ## Prerequisites
 
