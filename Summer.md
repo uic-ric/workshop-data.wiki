@@ -149,10 +149,10 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
   install.packages("BiocManager")
 ```
 
-2.  Install edgeR, ComplexHeatmap and biomformat from Bioconductor
+2.  Install edgeR, ComplexHeatmap, biomformat, KEGGREST", and ANCOMBC from Bioconductor
 
 ```R
-BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat"), update=F)
+BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat","KEGGREST","ANCOMBC"), update=F)
 ```
 
 3. Install vegan from CRAN.
@@ -167,5 +167,11 @@ install.packages("vegan")
 library(edgeR)
 library(ComplexHeatmap)
 library(biomformat)
+library(KEGGREST)
+library(ANCOMBC)
 library(vegan)
+library(dplyr)
+library(tidyr)
+library(mia)
+
 ```
