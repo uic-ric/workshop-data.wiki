@@ -100,7 +100,7 @@ Also, make sure to have your chosen 2FA device with you on the workshop days.
 
 Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
 
-In addition to the above requirements, we also recommend that you install the R packages “edgeR”, “ComplexHeatmap”, "biomaRt", and "IsoformSwitchAnalyzeR"  prior to the workshop day.  
+In addition to the above requirements, install the R packages `edgeR`, `ComplexHeatmap`, `biomaRt`, and `IsoformSwitchAnalyzeR`  prior to the workshop day.  
 
 To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to ``Update all/some/none [a/s/n]:`` respond with ``n``.
 
@@ -128,9 +128,9 @@ library(IsoformSwitchAnalyzeR)
 
 ## Introduction to NGS
 
-Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#introduction-to-r)
+Set up your SSH client. Instructions can be found under  [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc).
 
-Install the Integrative Genomics Viewer (IGV) prior to the workshop day.  The following link has information for installing on macOS, Windows and Linux platforms.  Choose the option for your operating system and follow the instructions given on this site.
+Also install the Integrative Genomics Viewer (IGV) prior to the workshop day.  The following link has information for installing on macOS, Windows and Linux platforms.  Choose the option for your operating system and follow the instructions given on this site.
 
 https://software.broadinstitute.org/software/igv/download
 
@@ -138,7 +138,7 @@ https://software.broadinstitute.org/software/igv/download
 
 Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
 
-In addition to the above requirements, we also recommend that you install the R packages “edgeR”, “ComplexHeatmap”, "biomformat" and "vegan" prior to the workshop day.  
+In addition to the above requirements, also install the R packages `edgeR`, `ComplexHeatmap`, `biomformat` and `vegan` prior to the workshop day. Finally, R packages `tidyr` and `dplyr` are recommended for bonus take-home exercises but are not necessary during the workshop. Some of these may already be installed for previous workshop days.
 
 To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to ``Update all/some/none [a/s/n]:`` respond with ``n``.
 
