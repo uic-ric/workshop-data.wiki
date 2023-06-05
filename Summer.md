@@ -149,7 +149,7 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
   install.packages("BiocManager")
 ```
 
-2.  Install edgeR, ComplexHeatmap, biomformat, KEGGREST", and ANCOMBC from Bioconductor
+2.  Install edgeR, ComplexHeatmap, biomformat, KEGGREST, and ANCOMBC from Bioconductor
 
 ```R
 BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat","KEGGREST","ANCOMBC"), update=F)
