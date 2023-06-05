@@ -138,7 +138,7 @@ https://software.broadinstitute.org/software/igv/download
 
 Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
 
-In addition to the above requirements, also install the R packages `edgeR`, `ComplexHeatmap`, `biomformat` and `vegan` prior to the workshop day. Finally, R packages `tidyr` and `dplyr` are recommended for bonus take-home exercises but are not necessary during the workshop. Some of these may already be installed for previous workshop days.
+In addition to the above requirements, also install the R packages `edgeR`, `ComplexHeatmap`, `biomformat` and `vegan` prior to the workshop day. 
 
 To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to ``Update all/some/none [a/s/n]:`` respond with ``n``.
 
@@ -160,7 +160,6 @@ BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat"), update=F)
 ```R
 install.packages("vegan")
 install.packages("tidyr")
-install.packages("dplyr")
 ```
 
 4. Check installations. Try to load each package to confirm that the installation was successful:
@@ -169,9 +168,15 @@ install.packages("dplyr")
 
 library(ComplexHeatmap)
 library(biomformat)
-library(dplyr)
 library(edgeR)
-library(tidyr)
 library(vegan)
 
 ```
+
+### Take home exercises
+
+There are a number of "Take-home" or optional exercises included in the _Introduction to Metagenomics_ workshop.
+
+
+
+install.packages("dplyr")
