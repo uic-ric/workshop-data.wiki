@@ -159,6 +159,8 @@ BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat","KEGGREST","ANCOMB
 
 ```R
 install.packages("vegan")
+install.packages("tidyr")
+install.packages("dplyr")
 ```
 
 4. Check installations. Try to load each package to confirm that the installation was successful:
