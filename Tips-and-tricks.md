@@ -21,7 +21,7 @@ You will need to logout and login again for the changes to take effect. The name
 
 ## Automatically load authentication key
 
-### Windows users (PuTTY)
+### Windows users (PuTTY/WinSCP)
 To make Pageant automatically run and load keys at startup:
 
 - Find the location of pageant.exe
