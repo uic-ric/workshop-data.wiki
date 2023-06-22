@@ -21,3 +21,5 @@ We have also prepared tutorial videos describing, e.g., using SFTP clients to do
 [[Tutorials]]
 
 [[Software links]]
+
+[[Tips and tricks]]
