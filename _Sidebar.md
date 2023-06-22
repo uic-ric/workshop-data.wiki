@@ -1,9 +1,9 @@
 ## [Workshop general details](https://github.com/uic-ric/workshop-data/wiki)
 * [[Tips for Online workshops]]
 * [Cheatsheets](https://uofi.box.com/v/ricworkshops-cheatsheets)
+* [[Tips and tricks]]
 * [[Tutorials]]
 * [[Software links]]
-* [[Tips and tricks]]
 
 ## [[Winter-Spring]] Workshops
 * [Workshop days](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#workshop-days)
