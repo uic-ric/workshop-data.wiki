@@ -14,7 +14,7 @@ Using this setup, BASH will create a separate history file each time you login. 
 </pre>
 - Add the following to your <code>.bash_profile</code>
 <pre>
-HISTFILE=${HOME}/.history/histfile.$(date +'%m.%d.%Y').$(hostname).$$
+export HISTFILE=${HOME}/.history/histfile.$(date +'%m.%d.%Y').$(hostname).$$
 </pre>
 
 You will need to logout and login again for the changes to take effect. The name of the history files will include the date as month.day.year, e.g. ``01.30.2019`` is Jan 30th, 2019, the hostname of the system, and the PID of the original BASH process, this is just required to create unique history files for each login session on the same day.
