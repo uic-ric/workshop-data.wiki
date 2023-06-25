@@ -35,7 +35,9 @@ To make Pageant automatically run and load keys at startup:
 
 ### macOS users
 
-To automatically load your ssh keys add the following line to the `.profile` file in your home folder.   The best way to edit this file would be to open a Terminal window and use `nano .profile` to edit the file.
+To automatically load your ssh keys add the following line to the `.profile` file in your home folder.   
+
+*_NOTE_*: The best way to edit this file would be to open a Terminal window and use `nano .profile` to edit the file.
 
 ```
 # Enable the SSH agent and use password from Keychain
