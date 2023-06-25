@@ -32,3 +32,21 @@ To make Pageant automatically run and load keys at startup:
 - In 'Target' add: "[route to]/pageant.exe" myprivatekeyname.ppk
 - In 'Start in' add: "[route to myprivatekeyname.ppk]"
 - Click on the shortcut link and check that Pageant has started and has loaded your keys
+
+### macOS users
+
+To automatically load your ssh keys add the following line to the `.profile` file in your home folder.   The best way to edit this file would be to open a Terminal window and use `nano .profile` to edit the file.
+
+```
+# Enable the SSH agent and use password from Keychain
+ssh-add -q --apple-load-keychain
+```
+
+The next time you open a terminal session, you will be prompted to enter the passphrase for your SSH key(s) and it will load the keys into the running ssh-agent.   Once the keys are loaded, it will not prompt you to add the keys.
+
+On macOS, it is possible to store your key(s) passphrase in your Apple keychain to have it automatically unlock the key when it is added on your machine.  Execute the following commands to add your SSH key(s) and have macOS store the passphrase in your keychain.  The first command will remove any keys from the ssh-agent to ensure that it will load the keys into your keychain.  The second command will add the key and store the passphrase in your keychain.
+
+```
+ssh-add -D
+ssh-add --apple-use-keychain
+```
