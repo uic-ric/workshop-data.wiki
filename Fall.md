@@ -147,7 +147,7 @@ library(ggplot2)
 
 Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#introduction-to-r)
 
-In addition to the above requirements, we also recommend that you install the following R packages: "Seurat", "Matrix", "dplyr", "fossil", "ComplexHeatmap", "ggplot2", and "monocle". If you have already installed these packages, there is no need to install them again.
+In addition to the above requirements, we also recommend that you install the following R packages: "Seurat", "Matrix", "dplyr", "fossil", "ComplexHeatmap", "ggplot2". Additional packages "monocle" and "CytoTRACE" are optional, but we have included take-home exercises that use these packages. If you have already installed these packages, there is no need to install them again.
 
 1. If you have not already done so, install BiocManager for Bioconductor tools
 
@@ -172,7 +172,7 @@ install.packages('Seurat')
  install.packages('ggplot2')
 ```
 
-4. Install ComplexHeatmap and monocle from Bioconductor
+4. Install ComplexHeatmap and monocle from Bioconductor. Note that monocle is optional for the workshop, but used in a take-home exercise.
 
 ```R
 BiocManager::install("ComplexHeatmap", update=F)
