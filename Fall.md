@@ -251,7 +251,7 @@ library(reshape2)
 library(ComplexHeatmap)
 ```
 
-## GenePattern registration
+### GenePattern registration
 
 1. Open a web browser and navigate to https://cloud.genepattern.org/gp/pages/registerUser.jsf
 2. Fill out the registration form
@@ -275,3 +275,11 @@ The GenePattern will then create your account and will open the GenePattern web 
 3. Click **Register**
 
 [[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/MSigDB_Registration.png|width=500px]]
+
+
+### Complimentary IPA Analysis - Workshop
+
+The Research Informatics Core at UIC will be hosting a FREE Introduction to Ingenuity Pathway Analysis workshop, presented by a Qiagen IPA representative, on Wednesday, November 8,  from 9 a.m. to 1 p.m. This will provide a deeper look into the functionality of IPA to complement the above pathway analysis workshop. This event is free and will be held in person/virtually. Registration is Required. To register, please visit [go.uic.edu/ipaworkshop](http://go.uic.edu/ipaworkshop)
+
+
+Complimentary IPA Analysis - Workshop
