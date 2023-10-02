@@ -56,6 +56,8 @@ The following are links to installation instructions for R.  We will be using v4
 * MacOS: https://cran.rstudio.com/bin/macosx/
   * Note for **Mac M1 users**: we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build.
 * Linux: It is recommended to install via the package management system for your OS.  If you have any questions, send an email to cribioinfo@uic.edu.
+  * Debian/Ubuntu/Mint/derivatives: `sudo apt-get install r-base`
+  * RedHat/CentOS/derivatives: `sudo yum install R`
 
 If you have an older version of R installed on your laptop please update to v4.  Instructions on updating R can be found at https://uic-ric.github.io/workshop/updateR.html
 
@@ -70,6 +72,7 @@ This is a set of tools that allows R to compile certain packages.  Please use th
 
 * Windows: https://cran.rstudio.com/bin/windows/Rtools/
 * macOS (install Xcode and GNU Fortran compiler): https://mac.r-project.org/tools/
+* Linux: these tools were likely installed by your package manager when you installed R.
 
 ### XQuartz (Mac users only)
 
