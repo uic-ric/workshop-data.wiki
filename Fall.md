@@ -47,7 +47,6 @@ Laptop/desktop computer with at least 4GB RAM. Windows, Mac, or Linux, and high-
 If you have access to an external display, we recommend that you setup your laptop with an external display and extend your desktop so that you can have separate screens for the online workshop and your work, i.e. RStudio or SSH client. Please note. If you do NOT have an external display, you will still be able to fully participate in the workshop. Having an external display is NOT a requirement for the workshop.  The following URLs have instructions for setting up a dual display for different operating systems.
 
 * Window 10: https://support.microsoft.com/en-us/help/4340331/windows-10-set-up-dual-monitors
-* Windows 7: https://support.microsoft.com/en-us/help/976064/guided-help-dual-monitor-setup-is-easy-in-windows-7
 * macOS: https://support.apple.com/guide/mac-help/use-multiple-displays-mchl7c7ebe08/m​ac
 
 # Things to install prior to the workshop
