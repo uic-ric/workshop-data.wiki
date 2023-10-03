@@ -32,7 +32,15 @@ If you have any questions please contact us at cribioinfo@uic.edu.
 
 # Desktop/Laptop Requirements
 
-Laptop/desktop computer with at least 4GB RAM. Windows, Mac, or Linux, and high-speed Internet connection.
+Laptop/desktop computer with at least 4GB RAM. Windows, Mac, or Linux, and high-speed Internet connection.  We recommend the following minimum versions for each operating system.
+
+* Windows 10 or higher
+* macOS 11 or higher
+* Linux
+   * Ubuntu 20 or higher
+   * Redhat 7 or higher
+   * Fedora 36 or higher
+   * OpenSUSE 15 or higher
 
 ## External display (_OPTIONAL_ and _ONLINE Users ONLY_) 
 
