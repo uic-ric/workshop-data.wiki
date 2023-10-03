@@ -92,7 +92,7 @@ https://www.xquartz.org
 
 ## Advanced Topics in R
 
-Install R, Rstudio, and Rtools, instruction can be found under  "Introduction to R".
+Install R, Rstudio, and Rtools, instruction can be found under [Introduction to R](#introduction-to-R).
 
 In addition to the above requirements, we also recommend that you install the R packages "ggplot2", "doBy", "tidyr", "readxl",  and "openxlsx" prior to the workshop day. If you have already installed these packages, there is no need to install them again.
 
@@ -118,7 +118,7 @@ library(openxlsx)
 
 ## Advanced Statistics in edgeR
 
-Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#introduction-to-r)
+Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
 
 In addition to the above requirements, we also recommend that you install the R packages “edgeR”, “ComplexHeatmap”, "circlize", "biomaRt", and "ggplot2" prior to the workshop day. If you have already installed these packages, there is no need to install them again.
 
@@ -158,7 +158,7 @@ library(ggplot2)
 
 ## Single Cell RNA-seq
 
-Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#introduction-to-r)
+Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
 
 In addition to the above requirements, we also recommend that you install the following R packages: "Seurat", "Matrix", "dplyr", "fossil", "ComplexHeatmap", "ggplot2". Additional packages "monocle" and "CytoTRACE" are optional, but we have included take-home exercises that use these packages. If you have already installed these packages, there is no need to install them again.
 
@@ -230,7 +230,7 @@ library(CytoTRACE)
 
 ### Install R, RStudio, Rtools and important R packages
 
-Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Winter-Spring#introduction-to-r)
+Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
 
 In addition to the above requirements, we also recommend that you install the following R packages: "ggplot2", "circlize", "reshape2", and "ComplexHeatmap". If you have already installed these packages, there is no need to install them again. 
 
