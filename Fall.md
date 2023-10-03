@@ -35,7 +35,7 @@ If you have any questions please contact us at cribioinfo@uic.edu.
 Laptop/desktop computer with at least 4GB RAM. Windows, Mac, or Linux, and high-speed Internet connection.  We recommend the following minimum versions for each operating system.
 
 * Windows 10 or higher
-* macOS 11 or higher
+* macOS 11 or higher is recommended.  _However_, 10.13 or higher is _REQUIRED_ for the workshops.
 * Linux
    * Ubuntu 20 or higher
    * Redhat 7 or higher
@@ -62,6 +62,7 @@ The following are links to installation instructions for R.  We will be using v4
 * Windows: https://cran.rstudio.com/bin/windows/base/    
 * MacOS: https://cran.rstudio.com/bin/macosx/
   * Note for **Mac M1 users**: we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build.
+  * **We recommend macOS 11 or higher**.  _However_, if you are unable to upgrade macOS v11 and are running macOS 10.13 or higher you should install R-4.2.3.
 * Linux: It is recommended to install via the package management system for your OS.  If you have any questions, send an email to cribioinfo@uic.edu.
   * Debian/Ubuntu/Mint/derivatives: `sudo apt-get install r-base`
   * RedHat/CentOS/derivatives: `sudo yum install R`
@@ -72,6 +73,8 @@ If you have an older version of R installed on your laptop please update to v4. 
 Once you have R installed, please install RStudio.  The following link has installation instructions and links to the installers for different operating systems.
 
 * Rstudio: https://www.rstudio.com/products/rstudio/download/#download
+
+**For macOS users, we recommend macOS 11 or higher**.  _However_, if you are unable to upgrade your macOS system and are running macOS 10.13 or higher you can install RStudio using the installer available at https://dailies.rstudio.com/rstudio/spotted-wakerobin/desktop/macos/2022-07-2-576/
 
 ### Install Rtools
 
