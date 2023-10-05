@@ -4,11 +4,18 @@
 
 ## Workshop days
 
-1.  Introduction to R
-2.  Advanced Topics in R
-3.  Advanced Statistics in edgeR
-4.  Single Cell RNA-seq
-5.  Pathway Analysis
+1.  **Introduction to R**:<br>
+Learn the R studio interface and programming language, including data types, basic programming, reading and writing data, installing packages, basic statistics, and data visualization
+2.  **Advanced Topics in R**:<br>
+Topics covered include data manipulation and programming; plotting with ggplot; and additional statistical tests, including summary statistics, parametric/non-parametric tests, and multiple regression.
+3.  **Advanced Statistics in edgeR**:<br>
+Learn how to run pairwise, multi-group,and multi-factor statistics (e.g. one-way or two-way ANOVA, repeated measures), and batch effect corrections, in edgeR. Practice visualizing results in PCA plots and heatmaps. Applicable to RNA-seq, ChIP-seq, ATAC-seq, bisulfite-seq, and metagenomics. 
+4.  **Single Cell RNA-seq**:<br>
+Single cell transcriptome quantification, quality control, normalization, and clustering. Statistical tests for differential
+expression and composition. Evaluating the robustness of results, and putative cell type identification. Integration of scRNA-seq with VDJ or feature profiling data, as well as trajectory analysis, will also be covered.
+5.  **Pathway Analysis**:<br>
+Review and discussion of databases, statistical methods, and tools available for pathway analysis, including Gene
+Ontology, KEGG, MSigDB/GSEA, and Ingenuity Pathway Analysis (IPA). Network analysis and visualizations discussed as well.
 
 ## Prerequisites
 
