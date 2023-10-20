@@ -239,7 +239,7 @@ library(CytoTRACE)
 
 Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
 
-In addition to the above requirements, we also recommend that you install the following R packages: "ggplot2", "circlize", "scales", "tidyr", and "ComplexHeatmap". If you have already installed these packages, there is no need to install them again. 
+In addition to the above requirements, we also recommend that you install the following R packages: "ggplot2", "circlize", "tidyr", and "ComplexHeatmap". If you have already installed these packages, there is no need to install them again. 
 
 1. If you have not already done so, install BiocManager for Bioconductor tools
 
@@ -248,12 +248,11 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
   install.packages("BiocManager")
 ```
 
-2. Install ggplot2, circlize, scales and tidyr from CRAN.
+2. Install ggplot2, circlize, and tidyr from CRAN.
 
 ```R
 install.packages('ggplot2')
 install.packages('circlize')
-install.packages('scales')
 install.packages('tidyr')
 ```
 
@@ -268,7 +267,6 @@ BiocManager::install("ComplexHeatmap", update=F)
 ```R
 library(ggplot2)
 library(circlize)
-library(scales)
 library(tidyr)
 library(ComplexHeatmap)
 ```
