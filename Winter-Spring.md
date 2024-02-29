@@ -262,7 +262,7 @@ library(ComplexHeatmap)
    * Click “I’m not a robot”
 3. Click **Create My Account**
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/GenePattern_Registration.png|width=500px]] 
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/GenePattern_Registration.png|width=500px]] 
 
 The GenePattern will then create your account and will open the GenePattern web application. There is not additional steps you need to take and you can close your web browser.
 
@@ -274,4 +274,4 @@ The GenePattern will then create your account and will open the GenePattern web 
    * Enter your organization, e.g. “University of Illinois at Chicago” or “University of Chicago”
 3. Click **Register**
 
-[[https://github.com/uic-ric/uic-ric.github.io/blob/master/wiki_images/MSigDB_Registration.png|width=500px]]
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/MSigDB_Registration.png|width=500px]]
