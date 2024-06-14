@@ -52,7 +52,7 @@ The following are links to installation instructions for R.  We will be using v4
 
 * Windows: https://cran.rstudio.com/bin/windows/base/    
 * MacOS: https://cran.rstudio.com/bin/macosx/
-  * Note for **Mac M1 users**: we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build.
+    * Note for **Mac M1/M2/M3 users**: we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build. Use the link under **For older Intel Macs**.
 * Linux: It is recommended to install via the package management system for your OS.  If you have any questions, send an email to cribioinfo@uic.edu.
 
 If you have an older version of R installed on your laptop please update to v4.  Instructions on updating R can be found at https://uic-ric.github.io/workshop/updateR.html
