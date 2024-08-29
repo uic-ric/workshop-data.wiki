@@ -302,4 +302,8 @@ The GenePattern will then create your account and will open the GenePattern web 
 ### Complimentary IPA Analysis - Workshop
 [Detailed Flyer](https://uofi.box.com/s/kja3opzt8bai0vuo1rw8s30ix8y6wlg1)
 
-The Research Informatics Core at UIC will be hosting a FREE Introduction to Ingenuity Pathway Analysis workshop, presented by a Qiagen IPA representative, on Wednesday, November 8,  from 9 a.m. to 1 p.m. This will provide a deeper look into the functionality of IPA to complement the above pathway analysis workshop. This event is free and will be held in person/virtually. Registration is Required. To register, please visit [go.uic.edu/ipaworkshop](http://go.uic.edu/ipaworkshop).
+The Research Informatics Core at UIC will be hosting a FREE Introduction to Ingenuity Pathway Analysis workshop, presented by a Qiagen IPA representative, on Wednesday, November 6,  from 9 a.m. to 1 p.m. This will provide a deeper look into the functionality of IPA to complement the above pathway analysis workshop. This event is free and will be held in person/virtually. Registration is Required. To register, please visit [go.uic.edu/ipaworkshop](http://go.uic.edu/ipaworkshop).
+
+
+
+
