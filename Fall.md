@@ -307,9 +307,9 @@ The Research Informatics Core at UIC will be hosting a FREE Introduction to Inge
 Details:<br>
 **Session 1**: 9-11 am: Perform Pathway Analysis on 'Omics Data' <br>
 **Session 2**: 11-12 am: Mine IPA’s rich database for novel discoveries <br>
-**Lunch**: 12-1 pm: QIAGEN CLC Genomics Workbench Pizza Lunch & Learn <br>
-Powerful and scalable NGS data analysis for any species, any platform, any workflow
+**Lunch**: 12-1 pm: QIAGEN CLC Genomics Workbench Pizza Lunch & Learn <be> Powerful and scalable NGS data analysis for any species, any platform, any workflow <br>
 
+More information about each IPA Workshop Session can be found on the registration page [go.uic.edu/ipaworkshop](http://go.uic.edu/ipaworkshop)
 
 
 
