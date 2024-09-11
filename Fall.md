@@ -219,8 +219,16 @@ BiocManager::install("sva", update=F)
 
 Note that when you load the CytoTRACE library there may be additional warnings that Python packages `scanoramaCT` and `numpy` are required for analyzing across multiple batches. For our purposes we do not need this functionality and these warnings can be ignored. Refer to the CytoTRACE documentation for more details (https://cytotrace.stanford.edu/).
 
+6. Optionally, install `presto`, which allows Seurat to run Wilcox tests much more rapidly. You can skip this step, in which case running differential expression statistics will just take longer.
 
-6. Try to load each package to confirm that the installation was successful.
+```R
+devtools::install_github('immunogenomics/presto')
+```
+
+NOTE: if you see `Bad credentials` errors relating to a GitHub PAT credential, you can remove that by running `gitcreds::gitcreds_delete()` in R (confirming that you want to delete the credentials).
+
+
+7. Try to load each package to confirm that the installation was successful.
 
 ```R
 library(Seurat)
@@ -232,6 +240,8 @@ library(monocle)
 library(ggplot2)
 library(cowplot)
 library(CytoTRACE)
+# if you installed presto:
+library(presto)
 ```
 
 ## Pathway Analysis
