@@ -282,7 +282,7 @@ library(ggplot2)
 library(circlize)
 library(tidyr)
 library(ComplexHeatmap)
-librart(reshape2)
+library(reshape2)
 ```
 
 ### GenePattern registration
