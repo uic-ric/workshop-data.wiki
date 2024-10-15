@@ -201,7 +201,7 @@ BiocManager::install("monocle", update=F)
 ```
 5. Install CytoTRACE, which is from a custom repository. **This is optional**, but we include a take-home exercise using CytoTRACE if you would like to try it:
 
-* Download the CytoTRACE installation source from https://cytotrace.stanford.edu/. For the latest version go to the CytoTRACE website and then click on Install R Package in the sidebar menu.
+* Download the CytoTRACE installation source from https://cytotrace.stanford.edu/. For the latest version go to the CytoTRACE website and then **click on Install R Package in the sidebar menu**.
 * Execute the following commands in R. Modify the PATH/TO/DOWNLOAD to reflect the directory where you download the CytoTRACE installation package. You may need to install the `devtools` R package also.
 
 ```R
