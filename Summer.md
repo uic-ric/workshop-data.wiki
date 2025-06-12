@@ -105,7 +105,7 @@ Setup a SSH client and UIC Duo 2 factor authentication.  _ONLINE users_ will als
 
 Also install the Integrative Genomics Viewer (IGV) prior to the workshop day.  The following link has information for installing on macOS, Windows and Linux platforms.  Choose the option for your operating system and follow the instructions given on this site.
 
-https://software.broadinstitute.org/software/igv/download
+https://igv.org/doc/desktop/#DownloadPage/
 
 ## Introduction to RNAseq
 
