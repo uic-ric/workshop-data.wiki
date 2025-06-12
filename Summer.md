@@ -5,15 +5,15 @@
 ## Workshop days
 1. Introduction to R 
 2. Introduction to Linux/HPC
-3. Introduction to RNA-Seq (prerequisite: R and Linux/HPC)
-4. Introduction to NGS (prerequisite: Linux/HPC)
-5. Introduction to Metagenomics (prerequisite: R)
+3. Introduction to NGS (prerequisite: Linux/HPC)
+4. Introduction to RNA-Seq (prerequisite: R and Linux/HPC)
+5. Introduction to Metagenomics (prerequisite: R and Linux/HPC)
 
 ## Prerequisites
 
 "_Introduction to RNA-Seq_" and "_Introduction to Metagenomics_" workshop days assume knowledge and skills that will be covered in the **Introduction to R workshop**. _**Registration for the pre-requisite day is strongly recommended**_ unless the attendee is confident in their abilities or has attended an RIC Introduction to R workshop in the past.
 
-"_Introduction to RNA-Seq_" and "_Introduction to NGS_" workshop days assume knowledge and skills that will be covered in the **Introduction to Linux/HPC**. _**Registration for the pre-requisite day is strongly recommended**_ unless the attendee is confident in their abilities or has attended an RIC Introduction to Linux/HPC workshop in the past.
+"_Introduction to RNA-Seq_", "_Introduction to NGS_" and "_Introduction to Metagenomics_" workshop days assume knowledge and skills that will be covered in the **Introduction to Linux/HPC**. _**Registration for the pre-requisite day is strongly recommended**_ unless the attendee is confident in their abilities or has attended an RIC Introduction to Linux/HPC workshop in the past.
 
 **_If an attendee opts out of prerequisite workshop day(s), they assume full responsibility for the level of skill required for the later workshop days. No refunds, discounts, or supplementary lessons will be given._**
 
