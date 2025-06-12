@@ -13,8 +13,8 @@
 * [Pre-workshop tasks](https://github.com/uic-ric/workshop-data/wiki/Summer#things-to-install-prior-to-the-workshop)
   * [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
   * [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
-  * [Introduction to RNAseq](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-rnaseq)
   * [Introduction to NGS](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-ngs)
+  * [Introduction to RNAseq](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-rnaseq)
   * [Introduction to Metagenomics](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-metagenomics)
 
 
