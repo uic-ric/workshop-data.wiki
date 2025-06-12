@@ -90,13 +90,26 @@ If you have a Windows computer, you will need to install SSH client prior to the
 If you have a MacOS computer, install an SFTP client.  
 * We recommend CyberDuck: https://cyberduck.io/
 
-### Setup 2 factor authentication (UIC Users only)
+### UIC VPN (_ONLINE Users ONLY_)
 
-FOR UIC USERS ONLY:
+Remote users will need to use the UIC VPN to access the HPC system (Lakeshore).  For instructions on how to setup and use the UIC VPN please visit https://help.uillinois.edu/TDClient/37/uic/KB/ArticleDet?ID=974
+
+### Setup 2 factor authentication
+
 Make sure to enable Duo 2 factor authentication (2FA) for your account (https://verify.uillinois.edu).  
 Also, make sure to have your chosen 2FA device with you on the workshop days. 
 
+## Introduction to NGS
+
+Setup a SSH client and UIC Duo 2 factor authentication.  _ONLINE users_ will also need to setup the UIC VPN.  Instructions can be found under  [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
+
+Also install the Integrative Genomics Viewer (IGV) prior to the workshop day.  The following link has information for installing on macOS, Windows and Linux platforms.  Choose the option for your operating system and follow the instructions given on this site.
+
+https://software.broadinstitute.org/software/igv/download
+
 ## Introduction to RNAseq
+
+Setup a SSH client and UIC Duo 2 factor authentication.  _ONLINE users_ will also need to setup the UIC VPN.  Instructions can be found under  [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
 
 Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
 
@@ -126,15 +139,9 @@ library(biomaRt)
 library(IsoformSwitchAnalyzeR)
 ```
 
-## Introduction to NGS
-
-Set up your SSH client. Instructions can be found under  [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc).
-
-Also install the Integrative Genomics Viewer (IGV) prior to the workshop day.  The following link has information for installing on macOS, Windows and Linux platforms.  Choose the option for your operating system and follow the instructions given on this site.
-
-https://software.broadinstitute.org/software/igv/download
-
 ## Introduction to Metagenomics
+
+Setup a SSH client and UIC Duo 2 factor authentication.  _ONLINE users_ will also need to setup the UIC VPN.  Instructions can be found under  [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
 
 Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
 
