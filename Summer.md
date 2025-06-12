@@ -113,7 +113,7 @@ Setup a SSH client and UIC Duo 2 factor authentication.  _ONLINE users_ will als
 
 Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
 
-In addition to the above requirements, install the R packages `edgeR`, `ComplexHeatmap`, `rtracklayer`, ggplot2`, and `ggrepel`  prior to the workshop day.  
+In addition to the above requirements, install the R packages `edgeR`, `ComplexHeatmap`, `rtracklayer`, `ggplot2`, and `ggrepel`  prior to the workshop day.  
 
 To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to ``Update all/some/none [a/s/n]:`` respond with ``n``.
 
@@ -129,13 +129,13 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
 ```R
 BiocManager::install(c("edgeR", "ComplexHeatmap", "rtracklayer"), update=F)
 ```
-2. CRAN packages. Install ggplot2 and ggrepel.
+3. CRAN packages. Install ggplot2 and ggrepel.
 
 ```R
 install.packages(c("ggplot2", "ggrepel"))
 ```
 
-3. Check installations. Try to load each package to confirm that the installation was successful:
+4. Check installations. Try to load each package to confirm that the installation was successful:
 
 ```R 
 library(edgeR)
