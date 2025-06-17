@@ -205,10 +205,10 @@ There are a number of "Take-home" or optional exercises included in the _Introdu
 
 **NOTE**: Installing these packages is _**OPTIONAL**_ and not required for the _Introduction to Metagenomics_ workshop.
 
-2.  Install `KEGGREST` and `ANCOMBC` from Bioconductor
+2.  Install `KEGGREST`, `ANCOMBC`, and `mia` from Bioconductor
 
 ```R
-BiocManager::install(c("KEGGREST", "ANCOMBC"), update=F)
+BiocManager::install(c("KEGGREST", "ANCOMBC", "mia"), update=F)
 ```
 
 2. Install `tidyr` and `dplyr` from CRAN.
