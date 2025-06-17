@@ -107,6 +107,20 @@ Also install the Integrative Genomics Viewer (IGV) prior to the workshop day.  T
 
 https://igv.org/doc/desktop/#DownloadPage/
 
+**NOTE FOR MAC USERS**.  The "default" installation button for IGV will appear as the Apple chip, a.k.a Apple Silicon.  Make sure to install the proper version for your computer.  If you computer has an Intel chip be sure to install the Mac Intel version.
+
+<div style="text-align:center">
+<img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/IGV_mac_1.png" height="400px" align="center">
+</div>
+
+If you are not sure if your computer has a Intel or Apple Silicon processor click on the Apple menu and select _About this Mac_.  
+
+<img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/IGV_mac_2.png">
+
+<img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/IGV_mac_3.png" height="300px">
+
+In the dialog, if the processor name contains the word "Intel" then it's an Intel chip.  If the processor name starts with Apple and has an M number, then it is Apple Silicon.
+
 ## Introduction to RNAseq
 
 Setup a SSH client and UIC Duo 2 factor authentication.  _ONLINE users_ will also need to setup the UIC VPN.  Instructions can be found under  [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
