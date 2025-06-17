@@ -201,9 +201,16 @@ library(vegan)
 
 ### Take-home and Optional Exercises
 
-There are a number of "Take-home" or optional exercises included in the _Introduction to Metagenomics_ workshop.  If you wish to run these exercises you will need to install the packages `dplyr`, `tidyr`, `KEGGREST` and `ANCOMBC`.
+There are a number of "Take-home" or optional exercises included in the _Introduction to Metagenomics_ workshop.  If you wish to run these exercises you will need to install the packages `dplyr`, `tidyr`, `KEGGREST`, `ANCOMBC`, and `mia`.
 
 **NOTE**: Installing these packages is _**OPTIONAL**_ and not required for the _Introduction to Metagenomics_ workshop.
+
+1. Install `dplyr` and `tidyr` from CRAN.
+
+```R
+install.packages("dplyr")
+install.packages("tidyr")
+```
 
 2.  Install `KEGGREST`, `ANCOMBC`, and `mia` from Bioconductor
 
@@ -211,20 +218,11 @@ There are a number of "Take-home" or optional exercises included in the _Introdu
 BiocManager::install(c("KEGGREST", "ANCOMBC", "mia"), update=F)
 ```
 
-2. Install `tidyr` and `dplyr` from CRAN.
-
-```R
-install.packages("tidyr")
-install.packages("dplyr")
-```
-
 3. Check installations. Try to load each package to confirm that the installation was successful:
 
 ```R 
-
+library(dplyr)
+library(tidyr)
 library(KEGGREST)
 library(ANCOMBC)
-library(tidyr)
-library(dplyr)
-
 ```
