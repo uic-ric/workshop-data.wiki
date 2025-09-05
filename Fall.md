@@ -183,7 +183,7 @@ BiocManager::install('multtest', update=F)
 install.packages('Seurat')
 ```
 
-3. Install Matrix, dplyr, and fossil from CRAN
+3. Install Matrix, dplyr, fossil, ggplot2, and cowplot from CRAN
 
 ```R
  install.packages('Matrix')
@@ -199,6 +199,7 @@ install.packages('Seurat')
 BiocManager::install("ComplexHeatmap", update=F)
 BiocManager::install("monocle", update=F)
 ```
+
 5. Install CytoTRACE, which is from a custom repository. **This is optional**, but we include a take-home exercise using CytoTRACE if you would like to try it:
 
 * Download the CytoTRACE installation source from https://cytotrace.stanford.edu/. For the latest version go to the CytoTRACE website and then **click on Install R Package in the sidebar menu**.
