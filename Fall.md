@@ -193,11 +193,12 @@ install.packages('Seurat')
  install.packages('cowplot')
 ```
 
-4. Install ComplexHeatmap, scds, and monocle from Bioconductor. Note that monocle is optional for the workshop, but used in a take-home exercise.
+4. Install ComplexHeatmap, scds, SingleCellExperiment, and monocle from Bioconductor. Note that monocle is optional for the workshop, but used in a take-home exercise.
 
 ```R
 BiocManager::install("ComplexHeatmap", update=F)
 BiocManager::install("scds", update=F)
+BiocManager::install("SingleCellExperiment", update=F)
 BiocManager::install("monocle", update=F)
 ```
 
@@ -239,6 +240,7 @@ library(dplyr)
 library(fossil)
 library(ComplexHeatmap)
 library(scds)
+library(SingleCellExperiment)
 library(monocle)
 library(ggplot2)
 library(cowplot)
