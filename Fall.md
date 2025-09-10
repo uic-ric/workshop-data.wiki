@@ -209,7 +209,7 @@ The GenePattern will then create your account and will open the GenePattern web 
 
 Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
 
-There are a number of required packages that are needed for this workshop, and some others that are used in take-home exercises, but do not need to be installed to participate in the workshop day. If you have already installed some of these packages there is no need to re-install them.
+There are a number of required packages that are _required_ for this workshop, and some others that are _optional_ (used in take-home exercises, but do not need to be installed to participate in the workshop day). If you have already installed these packages there is no need to re-install them.
 
 **Required packages:** Seurat, multtest, circlize, ComplexHeatmap, dplyr, edgeR, ggplot2, Matrix
 
