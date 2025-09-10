@@ -328,6 +328,11 @@ library(SingleCellExperiment)
 library(vegan)
 ```
 
+## Machine Learning
+
+Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
+
+Other notes coming soon!
 
 ### Complimentary IPA Analysis - Workshop
 [Flyer](https://uofi.box.com/s/sfm0tnk1eakor1jglcwfva66lxdr7ch5)
