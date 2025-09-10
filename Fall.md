@@ -223,7 +223,7 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
 ```
 
 ```
-BiocManager::install('multtest', update=F) 
+BiocManager::install("multtest", update=F) 
 BiocManager::install("ComplexHeatmap", update=F)
 BiocManager::install("circlize", update=F)
 BiocManager::install("edgeR", update=F)
