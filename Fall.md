@@ -61,7 +61,7 @@ If you have access to an external display, we recommend that you setup your lapt
 
 Please complete the following items before the workshop days you will be attending.
 
-## Introduction to R
+## R Essentials for Data Analysis
 
 ### Install R on your laptop
 
