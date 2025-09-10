@@ -4,17 +4,17 @@
 
 ## Workshop days
 
-1.  **R Essentials for Data Analysis**:<br>
+1.  **[R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis)**:<br>
 Learn the RStudio interface and programming language, including data types, basic programming, reading and writing data, installing packages, and basic statistics. The workshop also covers data manipulation and programming, plotting with ggplot2, and additional statistical tests, including summary statistics, parametric and non-parametric tests, and multiple regression.
-2.  **Advanced Statistics in edgeR**:<br>
+2.  **[Advanced Statistics in edgeR](#Advanced-Statistics-in-edgeR)**:<br>
 Learn how to run pairwise, multi-group,and multi-factor statistics (e.g. one-way or two-way ANOVA, repeated measures), and batch effect corrections, in edgeR. Practice visualizing results in PCA plots and heatmaps. Applicable to RNA-seq, ChIP-seq, ATAC-seq, bisulfite-seq, and metagenomics. 
-3.  **Pathway Analysis**:<br>
+3.  **[Pathway Analysis](#Pathway-Analysis)**:<br>
 Review and discussion of databases, statistical methods, and tools available for pathway analysis, including Gene
 Ontology, KEGG, MSigDB/GSEA, and Ingenuity Pathway Analysis (IPA). Network analysis and visualizations discussed as well.
-4.  **Single Cell RNA-seq**:<br>
+4.  **[Single Cell RNA-seq](#Single-Cell-RNA-seq)**:<br>
 Single cell transcriptome quantification, quality control, normalization, and clustering. Statistical tests for differential
 expression and composition. Evaluating the robustness of results, and putative cell type identification. Integration of scRNA-seq with VDJ or feature profiling data, as well as trajectory analysis, will also be covered.
-5.  **Machine Learning**:<br>
+5.  **[Machine Learning](#Machine-Learning)**:<br>
 Strategies for feature selection from -omics and clinical data sets, review of classification algorithms (e.g., Random Forest, Neural Net), machine learning model training, model evaluation (ROC/AUC, precision-recall, confusion matrix), and model interpretation for machine learning applications in -omics data sets.
 
 
@@ -103,7 +103,7 @@ Note that we will install several other R packages during the workshop, but thes
 
 ## Advanced Statistics in edgeR
 
-Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
+Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis).
 
 In addition to the above requirements, also install the R packages “edgeR”, “ComplexHeatmap”, "circlize", "biomaRt", and "ggplot2" prior to the workshop day. If you have already installed these packages, there is no need to install them again.
 
@@ -144,7 +144,7 @@ library(ggplot2)
 
 ### Install R, RStudio, Rtools and important R packages
 
-Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
+Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis).
 
 In addition to the above requirements, also install the following R packages: "ggplot2", "circlize", "tidyr", and "ComplexHeatmap". If you have already installed these packages, there is no need to install them again. 
 
@@ -207,7 +207,7 @@ The GenePattern will then create your account and will open the GenePattern web 
 
 ## Single Cell RNA-seq
 
-Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
+Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis).
 
 There are a number of required packages that are _required_ for this workshop, and some others that are _optional_ (used in take-home exercises, but do not need to be installed to participate in the workshop day). If you have already installed these packages there is no need to re-install them.
 
@@ -330,7 +330,7 @@ library(vegan)
 
 ## Machine Learning
 
-Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
+Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis).
 
 Other notes coming soon!
 
