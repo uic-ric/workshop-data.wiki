@@ -235,6 +235,7 @@ BiocManager::install("edgeR", update=F)
 install.packages('Seurat')
 install.packages('Matrix')
 install.packages('dplyr')
+install.packages('tidyr')
 install.packages('ggplot2')
 ```
 
@@ -247,6 +248,7 @@ library(circlize)
 library(ComplexHeatmap)
 library(dplyr)
 library(edgeR)
+library(tidyr)
 library(ggplot2)
 library(Matrix)
 ```
@@ -292,7 +294,6 @@ BiocManager::install("monocle", update=F)
 ```R
 install.packages('fossil')
 install.packages('cowplot')
-install.packages('tidyr')
 install.packages('vegan')
 ```
 
@@ -322,7 +323,6 @@ library(cowplot)
 library(CytoTRACE)
 library(fossil)
 library(monocle)
-library(tidyr)
 library(scds)
 library(SingleCellExperiment)
 library(vegan)
