@@ -4,22 +4,23 @@
 
 ## Workshop days
 
-1.  **Introduction to R**:<br>
-Learn the R studio interface and programming language, including data types, basic programming, reading and writing data, installing packages, basic statistics, and data visualization
-2.  **Advanced Topics in R**:<br>
-Topics covered include data manipulation and programming; plotting with ggplot; and additional statistical tests, including summary statistics, parametric/non-parametric tests, and multiple regression.
-3.  **Advanced Statistics in edgeR**:<br>
+1.  **R Essentials for Data Analysis**:<br>
+Learn the RStudio interface and programming language, including data types, basic programming, reading and writing data, installing packages, and basic statistics. The workshop also covers data manipulation and programming, plotting with ggplot2, and additional statistical tests, including summary statistics, parametric and non-parametric tests, and multiple regression.
+2.  **Advanced Statistics in edgeR**:<br>
 Learn how to run pairwise, multi-group,and multi-factor statistics (e.g. one-way or two-way ANOVA, repeated measures), and batch effect corrections, in edgeR. Practice visualizing results in PCA plots and heatmaps. Applicable to RNA-seq, ChIP-seq, ATAC-seq, bisulfite-seq, and metagenomics. 
+3.  **Pathway Analysis**:<br>
+Review and discussion of databases, statistical methods, and tools available for pathway analysis, including Gene
+Ontology, KEGG, MSigDB/GSEA, and Ingenuity Pathway Analysis (IPA). Network analysis and visualizations discussed as well.
 4.  **Single Cell RNA-seq**:<br>
 Single cell transcriptome quantification, quality control, normalization, and clustering. Statistical tests for differential
 expression and composition. Evaluating the robustness of results, and putative cell type identification. Integration of scRNA-seq with VDJ or feature profiling data, as well as trajectory analysis, will also be covered.
-5.  **Pathway Analysis**:<br>
-Review and discussion of databases, statistical methods, and tools available for pathway analysis, including Gene
-Ontology, KEGG, MSigDB/GSEA, and Ingenuity Pathway Analysis (IPA). Network analysis and visualizations discussed as well.
+5.  **Machine Learning**:<br>
+Strategies for feature selection from -omics and clinical data sets, review of classification algorithms (e.g., Random Forest, Neural Net), machine learning model training, model evaluation (ROC/AUC, precision-recall, confusion matrix), and model interpretation for machine learning applications in -omics data sets.
+
 
 ## Prerequisites
 
-"_Advanced Topics in R_", "_Advanced Statistics in edgeR_", "_Advanced Statistics in edgeR_", "_Single Cell RNA-seq_" and "_Pathway Analysis_" workshop days assume knowledge and skills that will be covered in the **Introduction to R workshop**. _**Registration for the pre-requisite day is strongly recommended**_ unless the attendee is confident in their abilities, or has attended an RIC Introduction to R workshop in the past.
+Adv EdgeR, Pathway, scRNA-seq and Machine Learning  workshop days (days 2-5) assume knowledge and skills that will be covered in R workshop day (day 1). Registration for these pre-requisite days is strongly recommended unless the attendee is very confident in their abilities. If an attendee opts out of pre-requisite workshop days, then they assume full responsibility for the level of skill required for the later workshop days.
 
 **_If an attendee opts out of prerequisite workshop day(s), they assume full responsibility for the level of skill required for the later workshop days. No refunds, discounts, or supplementary lessons will be given._**
 
@@ -97,37 +98,14 @@ This installs the XQuartz terminal for Mac, which is a necessary external depend
 
 https://www.xquartz.org
 
-## Advanced Topics in R
+Note that we will install several other R packages during the workshop, but these do not need to be installed ahead of time.
 
-Install R, Rstudio, and Rtools, instruction can be found under [Introduction to R](#introduction-to-R).
-
-In addition to the above requirements, we also recommend that you install the R packages "ggplot2", "doBy", "tidyr", "readxl",  and "openxlsx" prior to the workshop day. If you have already installed these packages, there is no need to install them again.
-
-To install these packages, open an RStudio session, and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to `Update all/some/none [a/s/n]:` respond with ``n``.
-
-```R
-install.packages('ggplot2')
-install.packages('doBy')
-install.packages('tidyr')
-install.packages('readxl')
-install.packages('openxlsx')
-```
-
-After installation, try to load each package to confirm that the installation was successful.
-
-```R
-library(ggplot2)
-library(doBy)
-library(tidyr)
-library(readxl)
-library(openxlsx)
-```
 
 ## Advanced Statistics in edgeR
 
 Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
 
-In addition to the above requirements, we also recommend that you install the R packages “edgeR”, “ComplexHeatmap”, "circlize", "biomaRt", and "ggplot2" prior to the workshop day. If you have already installed these packages, there is no need to install them again.
+In addition to the above requirements, also install the R packages “edgeR”, “ComplexHeatmap”, "circlize", "biomaRt", and "ggplot2" prior to the workshop day. If you have already installed these packages, there is no need to install them again.
 
 To install these packages, open an RStudio session, and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to ``Update all/some/none [a/s/n]:`` respond with ``n``.
 
@@ -144,7 +122,7 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
   install.packages("BiocManager")
 ```
 
-3. Bioconductor packages. Install edgeR, ComplexHeatmap, and biomartRT from Bioconductor.
+3. Bioconductor packages. Install edgeR, ComplexHeatmap, and biomaRt from Bioconductor.
 
 ```R
 BiocManager::install("edgeR", update=F)
@@ -162,101 +140,13 @@ library(circlize)
 library(biomaRt)
 library(ggplot2)
 ```
-
-## Single Cell RNA-seq
-
-Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
-
-In addition to the above requirements, we also recommend that you install the following R packages: "Seurat", "Matrix", "dplyr", "fossil", "ComplexHeatmap", "ggplot2", and "cowplot". Additional packages "monocle" and "CytoTRACE" are optional, but we have included take-home exercises that use these packages. If you have already installed these packages, there is no need to install them again.
-
-1. If you have not already done so, install BiocManager for Bioconductor tools
-
-```R
-if ( ! requireNamespace("BiocManager", quietly = TRUE) ) 
-  install.packages("BiocManager")
-```
-
-2. Seurat. Seurat requires the multtest package from Bioconductor, but it is installed from CRAN:
-
-```R
-BiocManager::install('multtest', update=F) 
-install.packages('Seurat')
-```
-
-3. Install Matrix, dplyr, fossil, ggplot2, and cowplot from CRAN
-
-```R
- install.packages('Matrix')
- install.packages('dplyr')
- install.packages('fossil')
- install.packages('ggplot2')
- install.packages('cowplot')
-```
-
-4. Install ComplexHeatmap, scds, SingleCellExperiment, and monocle from Bioconductor. Note that monocle is optional for the workshop, but used in a take-home exercise.
-
-```R
-BiocManager::install("ComplexHeatmap", update=F)
-BiocManager::install("scds", update=F)
-BiocManager::install("SingleCellExperiment", update=F)
-BiocManager::install("monocle", update=F)
-```
-
-5. Install CytoTRACE, which is from a custom repository. **This is optional**, but we include a take-home exercise using CytoTRACE if you would like to try it:
-
-* Download the CytoTRACE installation source from https://cytotrace.stanford.edu/. For the latest version go to the CytoTRACE website and then **click on Install R Package in the sidebar menu**.
-* Execute the following commands in R. Modify the PATH/TO/DOWNLOAD to reflect the directory where you download the CytoTRACE installation package. You may need to install the `devtools` R package also.
-
-```R
-if ( ! requireNamespace("devtools"))
-   install.packages("devtools")
-
-devtools::install_local("PATH/TO/DOWNLOAD/CytoTRACE_0.3.3.tar.gz")
-```
-
-NOTE: If CytoTRACE could not be installed because `ERROR: dependency 'sva' is not available for package 'CytoTRACE'`, install “sva” using BiocManager.
-
-```R
-BiocManager::install("sva", update=F)
-```
-
-Note that when you load the CytoTRACE library there may be additional warnings that Python packages `scanoramaCT` and `numpy` are required for analyzing across multiple batches. For our purposes we do not need this functionality and these warnings can be ignored. Refer to the CytoTRACE documentation for more details (https://cytotrace.stanford.edu/).
-
-6. Optionally, install `presto`, which allows Seurat to run Wilcox tests much more rapidly. You can skip this step, in which case running differential expression statistics will just take longer.
-
-```R
-devtools::install_github('immunogenomics/presto')
-```
-
-NOTE: if you see `Bad credentials` errors relating to a GitHub PAT credential, you can remove that by running `gitcreds::gitcreds_delete()` in R (confirming that you want to delete the credentials).
-
-
-7. Try to load each package to confirm that the installation was successful.
-
-```R
-library(Seurat)
-library(Matrix)
-library(dplyr)
-library(fossil)
-library(ComplexHeatmap)
-library(scds)
-library(SingleCellExperiment)
-library(monocle)
-library(ggplot2)
-library(cowplot)
-library(CytoTRACE)
-# if you installed presto:
-library(presto)
-```
-
 ## Pathway Analysis
-
 
 ### Install R, RStudio, Rtools and important R packages
 
 Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
 
-In addition to the above requirements, we also recommend that you install the following R packages: "ggplot2", "circlize", "tidyr", and "ComplexHeatmap". If you have already installed these packages, there is no need to install them again. 
+In addition to the above requirements, also install the following R packages: "ggplot2", "circlize", "tidyr", and "ComplexHeatmap". If you have already installed these packages, there is no need to install them again. 
 
 1. If you have not already done so, install BiocManager for Bioconductor tools
 
@@ -314,6 +204,129 @@ The GenePattern will then create your account and will open the GenePattern web 
 3. Click **Register**
 
 [[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/MSigDB_Registration.png|width=500px]]
+
+## Single Cell RNA-seq
+
+Install R, Rstudio, and Rtools.  Instructions can be found under [Introduction to R](#introduction-to-r)
+
+There are a number of required packages that are needed for this workshop, and some others that are used in take-home exercises, but do not need to be installed to participate in the workshop day. If you have already installed some of these packages there is no need to re-install them.
+
+**Required packages:** Seurat, multtest, circlize, ComplexHeatmap, dplyr, edgeR, ggplot2, Matrix
+
+1. From bioConductor:
+
+If you have not already done so, install BiocManager for Bioconductor tools
+
+```R
+if ( ! requireNamespace("BiocManager", quietly = TRUE) ) 
+  install.packages("BiocManager")
+```
+
+```
+BiocManager::install('multtest', update=F) 
+BiocManager::install("ComplexHeatmap", update=F)
+BiocManager::install("circlize", update=F)
+BiocManager::install("edgeR", update=F)
+```
+
+2. From CRAN
+
+```
+install.packages('Seurat')
+install.packages('Matrix')
+install.packages('dplyr')
+install.packages('ggplot2')
+```
+
+3. Test loading:
+
+```
+library(Seurat)
+library(multtest)
+library(circlize)
+library(ComplexHeatmap)
+library(dplyr)
+library(edgeR)
+library(ggplot2)
+library(Matrix)
+```
+
+**Highly recommended packages:** presto
+
+`presto` has a very fast implementation of wilcox test, which we often use for differential expression statistics in single-cell. If it is installed, Seurat will use it and the differential stats will run much faster. If it is not installed then Seurat will use the base R function and differential stats will run slower.
+
+Install devtools from CRAN:
+
+```
+install.packages('devtools')
+```
+
+Then install presto from GitHub:
+
+```
+devtools::install_github('immunogenomics/presto')
+```
+
+NOTE: if you see `Bad credentials` errors relating to a GitHub PAT credential, you can remove that by running `gitcreds::gitcreds_delete()` in R (confirming that you want to delete the credentials).
+
+Test loading:
+
+```
+library(presto)
+```
+
+
+**Optional packages:** cowplot, CytoTRACE, fossil, monocle, tidyr, scds, SingleCellExperiment, vegan
+
+
+1. Installation from BioConductor:
+
+```
+BiocManager::install("scds", update=F)
+BiocManager::install("SingleCellExperiment", update=F)
+BiocManager::install("monocle", update=F)
+```
+
+2. Installation from CRAN:
+
+```R
+install.packages('fossil')
+install.packages('cowplot')
+install.packages('tidyr')
+install.packages('vegan')
+```
+
+3. Install CytoTRACE, which is from a custom repository.
+
+* Download the CytoTRACE installation source from https://cytotrace.stanford.edu/. For the latest version go to the CytoTRACE website and then **click on Install R Package in the sidebar menu**.
+* Execute the following commands in R. Modify the PATH/TO/DOWNLOAD to reflect the directory where you download the CytoTRACE installation package. Ensure that `devtools` is installed (needed for presto earlier).
+
+```R
+if ( ! requireNamespace("devtools"))
+   install.packages("devtools")
+devtools::install_local("PATH/TO/DOWNLOAD/CytoTRACE_0.3.3.tar.gz")
+```
+
+NOTE: If CytoTRACE could not be installed because `ERROR: dependency 'sva' is not available for package 'CytoTRACE'`, install “sva” using BiocManager.
+
+```R
+BiocManager::install("sva", update=F)
+```
+
+Note that when you load the CytoTRACE library there may be additional warnings that Python packages `scanoramaCT` and `numpy` are required for analyzing across multiple batches. For our purposes we do not need this functionality and these warnings can be ignored. Refer to the CytoTRACE documentation for more details (https://cytotrace.stanford.edu/).
+
+4. Test loading:
+
+```
+library(cowplot)
+library(CytoTRACE)
+library(fossil)
+library(monocle)
+library(tidyr)
+library(scds)
+library(SingleCellExperiment)
+library(vegan)
+```
 
 
 ### Complimentary IPA Analysis - Workshop
