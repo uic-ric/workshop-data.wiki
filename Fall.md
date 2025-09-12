@@ -332,7 +332,46 @@ library(vegan)
 
 Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis).
 
-Other notes coming soon!
+1. CRAN packages 
+
+```R
+install.packages("tidyr")
+install.packages("ggplot2")
+install.packages("dplyr")
+install.packages("tibble")
+install.packages("caret")
+install.packages("glmnet")
+install.packages("randomForest")
+install.packages("pROC")
+install.packages("matrixStats")
+```
+
+2. Install Bioconductor. If you have not already done so, install BiocManager for Bioconductor tools
+
+```R
+if ( ! requireNamespace("BiocManager", quietly = TRUE) ) 
+  install.packages("BiocManager")
+```
+
+Installation from BioConductor:
+```
+BiocManager::install("TCGAretriever", update=F)
+```
+
+3. Check installations. Try to load each package to confirm that the installation was successful:
+
+```R 
+library(TCGAretriever)
+library(tidyr)
+library(ggplot2)
+library(dplyr)
+library(tibble)
+library(caret)
+library(glmnet)
+library(randomForest)
+library(pROC)
+library(matrixStats)
+```
 
 ### Complimentary IPA Analysis - Workshop
 [Flyer](https://uofi.box.com/s/sfm0tnk1eakor1jglcwfva66lxdr7ch5)
