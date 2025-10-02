@@ -374,9 +374,9 @@ library(matrixStats)
 ```
 
 ### Complimentary IPA Analysis - Workshop
-[Flyer](https://uofi.box.com/s/sfm0tnk1eakor1jglcwfva66lxdr7ch5)
+[Flyer](https://uofi.box.com/s/eea84n36ca909bu6s7kmgf2umznvlrew)
 
-The Research Informatics Core at UIC will be hosting a FREE Introduction to Ingenuity Pathway Analysis workshop, presented by a Qiagen IPA representative, on Wednesday, November 6,  from 9 a.m. to 1 p.m. This will provide a deeper look into the functionality of IPA to complement the above pathway analysis workshop. **This event is free and will be held in person/virtually. Registration is Required**. To register, please visit [go.uic.edu/ipaworkshop](http://go.uic.edu/ipaworkshop).
+The Research Informatics Core at UIC will be hosting a FREE Introduction to Ingenuity Pathway Analysis workshop, presented by a Qiagen IPA representative, on Thursday, November 13,  from 9 a.m. to 1 p.m. This will provide a deeper look into the functionality of IPA to complement the above pathway analysis workshop. **This event is free and will be held in person/virtually. Registration is Required**. To register, please visit [go.uic.edu/ipaworkshop](http://go.uic.edu/ipaworkshop).
 
 Details:<br>
 **Session 1**: 9-11 am: Perform Pathway Analysis on 'Omics Data' <br>
