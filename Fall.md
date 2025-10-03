@@ -283,7 +283,7 @@ library(presto)
 
 ```
 BiocManager::install("scds", update=F)
-BiocManager::install("SingleCellExperiment", update=F)
+BiocManager::install("SingleCellExperiment", update=F) ## NOTE: this should get installed automatically when you install scds
 BiocManager::install("monocle", update=F)
 ```
 
