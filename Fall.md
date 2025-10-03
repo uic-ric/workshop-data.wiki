@@ -161,7 +161,6 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
 install.packages('ggplot2')
 install.packages('circlize')
 install.packages('tidyr')
-install.packages('reshape2')
 ```
 
 3. Install ComplexHeatmapfrom Bioconductor:
@@ -177,7 +176,6 @@ library(ggplot2)
 library(circlize)
 library(tidyr)
 library(ComplexHeatmap)
-library(reshape2)
 ```
 
 ### GenePattern registration
