@@ -333,15 +333,16 @@ Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials f
 1. CRAN packages 
 
 ```R
-install.packages("tidyr")
-install.packages("ggplot2")
-install.packages("dplyr")
-install.packages("tibble")
 install.packages("caret")
+install.packages("doParallel")
+install.packages("ggplot2")
 install.packages("glmnet")
-install.packages("randomForest")
+install.packages("kernlab")
+install.packages("MLmetrics")
 install.packages("pROC")
-install.packages("matrixStats")
+install.packages("survival")
+install.packages("survminer")
+install.packages("tidyverse")
 ```
 
 2. Install Bioconductor. If you have not already done so, install BiocManager for Bioconductor tools
@@ -354,21 +355,24 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
 Installation from BioConductor:
 ```
 BiocManager::install("TCGAretriever", update=F)
+BiocManager::install("survcomp", update=F)
 ```
 
 3. Check installations. Try to load each package to confirm that the installation was successful:
 
 ```R 
-library(TCGAretriever)
-library(tidyr)
-library(ggplot2)
-library(dplyr)
-library(tibble)
 library(caret)
+library(doParallel)
+library(ggplot2)
 library(glmnet)
-library(randomForest)
+library(kernlab)
+library(MLmetrics)
 library(pROC)
-library(matrixStats)
+library(survcomp)
+library(survival)
+library(survminer)
+library(TCGAretriever)
+library(tidyverse)
 ```
 
 ### Complimentary IPA Analysis - Workshop
