@@ -65,24 +65,24 @@ Please complete the following items before the workshop days you will be attendi
 
 ### Install R on your laptop
 
-The following are links to installation instructions for R.  We will be using v4 for the workshop. Please use the link that corresponds to the operating system on your laptop.
+The following are links to installation instructions for R. Please use the link that corresponds to the operating system on your laptop.
 
 * Windows: https://cran.rstudio.com/bin/windows/base/    
 * MacOS: https://cran.rstudio.com/bin/macosx/
   * Note for **Mac M1 users**: we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build.
-  * **We recommend macOS 11 or higher**.  _However_, if you are unable to upgrade macOS v11 and are running macOS 10.13 or higher you should install R-4.2.3.
+  * **We recommend macOS 11 or higher**.  If you are running an older version of macOS and cannot upgrade please contact us (cribioinfo@uic.edu).
 * Linux: It is recommended to install via the package management system for your OS.  If you have any questions, send an email to cribioinfo@uic.edu.
   * Debian/Ubuntu/Mint/derivatives: `sudo apt-get install r-base`
   * RedHat/CentOS/derivatives: `sudo yum install R`
 
-If you have an older version of R installed on your laptop please update to v4.  Instructions on updating R can be found at https://uic-ric.github.io/workshop/updateR.html
+If you have an older version of R installed on your laptop please update to at least v4.  Instructions on updating R can be found at https://uic-ric.github.io/workshop/updateR.html
 
 ### Install RStudio
 Once you have R installed, please install RStudio.  The following link has installation instructions and links to the installers for different operating systems.
 
 * Rstudio: https://www.rstudio.com/products/rstudio/download/#download
 
-**For macOS users, we recommend macOS 11 or higher**.  _However_, if you are unable to upgrade your macOS system and are running macOS 10.13 or higher you can install RStudio using the installer available at https://dailies.rstudio.com/rstudio/spotted-wakerobin/desktop/macos/2022-07-2-576/
+**For macOS users, we recommend macOS 11 or higher**.  If you are running an older version of macOS and cannot upgrade please contact us (cribioinfo@uic.edu).
 
 ### Install Rtools
 
