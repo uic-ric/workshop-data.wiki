@@ -334,7 +334,6 @@ Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials f
 
 ```R
 install.packages("caret")
-install.packages("doParallel")
 install.packages("ggplot2")
 install.packages("glmnet")
 install.packages("kernlab")
@@ -362,7 +361,6 @@ BiocManager::install("survcomp", update=F)
 
 ```R 
 library(caret)
-library(doParallel)
 library(ggplot2)
 library(glmnet)
 library(kernlab)
