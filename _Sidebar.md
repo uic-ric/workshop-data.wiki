@@ -12,10 +12,10 @@
 * [Desktop/laptop requirements](https://github.com/uic-ric/workshop-data/wiki/Summer#desktoplaptop-requirements)
 * [Pre-workshop tasks](https://github.com/uic-ric/workshop-data/wiki/Summer#things-to-install-prior-to-the-workshop)
   * [R Essentials for Data Analysis](https://github.com/uic-ric/workshop-data/wiki/Summer#r-essentials-for-data-analysis)
-  * [Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#linuxhpc)
+  * [Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#linux-and-high-performance-computing)
   * [Bioinformatics in Python](https://github.com/uic-ric/workshop-data/wiki/Summer#bioinformatics-in-python)
-  * [RNAseq Analysis](https://github.com/uic-ric/workshop-data/wiki/Summer#rnaseq-analysis)
-  * [NGS Applications in Genomic](https://github.com/uic-ric/workshop-data/wiki/Summer#ngs-applications-in-genomic)
+  * [RNA-seq Analysis](https://github.com/uic-ric/workshop-data/wiki/Summer#rna-seq-analysis)
+  * [NGS Applications in Genomic](https://github.com/uic-ric/workshop-data/wiki/Summer#ngs-applications-in-genomics)
  
 
 ## [[Fall]] Workshops
