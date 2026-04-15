@@ -11,12 +11,12 @@
 * [Venue(s)](https://github.com/uic-ric/workshop-data/wiki/Summer#venues)
 * [Desktop/laptop requirements](https://github.com/uic-ric/workshop-data/wiki/Summer#desktoplaptop-requirements)
 * [Pre-workshop tasks](https://github.com/uic-ric/workshop-data/wiki/Summer#things-to-install-prior-to-the-workshop)
-  * [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
-  * [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
-  * [Introduction to NGS](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-ngs)
-  * [Introduction to RNAseq](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-rnaseq)
-  * [Introduction to Metagenomics](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-metagenomics)
-
+  * [R Essentials for Data Analysis](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
+  * [Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
+  * [Bioinformatics in Python](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-metagenomics)
+  * [RNAseq Analysis](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-rnaseq)
+  * [NGS Applications in Genomic](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-ngs)
+ 
 
 ## [[Fall]] Workshops
 * [Workshop days](https://github.com/uic-ric/workshop-data/wiki/Fall#workshop-days)
