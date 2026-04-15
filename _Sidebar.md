@@ -11,7 +11,7 @@
 * [Venue(s)](https://github.com/uic-ric/workshop-data/wiki/Summer#venues)
 * [Desktop/laptop requirements](https://github.com/uic-ric/workshop-data/wiki/Summer#desktoplaptop-requirements)
 * [Pre-workshop tasks](https://github.com/uic-ric/workshop-data/wiki/Summer#things-to-install-prior-to-the-workshop)
-  * [R Essentials for Data Analysis](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
+  * [R Essentials for Data Analysis](https://github.com/uic-ric/workshop-data/wiki/Summer#r-essentials-for-data-analysis)
   * [Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
   * [Bioinformatics in Python](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-metagenomics)
   * [RNAseq Analysis](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-rnaseq)
