@@ -46,7 +46,7 @@ If you have access to an external display, we recommend that you setup your lapt
 
 Please complete the following items before the workshop days you will be attending.
 
-## Introduction to R
+## R Essentials for Data Analysis
 
 ### Install R on your laptop
 
@@ -77,7 +77,7 @@ This installs the XQuartz terminal for Mac, which is a necessary external depend
 
 https://www.xquartz.org
 
-## Introduction to Linux/HPC
+## Linux and High-Performance Computing
 
 ### Install SSH client
 
@@ -101,29 +101,10 @@ Remote users will need to use the UIC VPN to access the HPC system (Lakeshore). 
 Make sure to enable Duo 2 factor authentication (2FA) for your account (https://verify.uillinois.edu).  
 Also, make sure to have your chosen 2FA device with you on the workshop days. 
 
-## Introduction to NGS
 
-Setup a SSH client and UIC Duo 2 factor authentication.  _ONLINE users_ will also need to setup the UIC VPN.  Instructions can be found under  [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
+## Bioinformatics in Python
 
-Also install the Integrative Genomics Viewer (IGV) prior to the workshop day.  The following link has information for installing on macOS, Windows and Linux platforms.  Choose the option for your operating system and follow the instructions given on this site.
-
-https://igv.org/doc/desktop/#DownloadPage/
-
-**NOTE FOR MAC USERS**.  The "default" installation button for IGV will appear as the Apple chip, a.k.a Apple Silicon.  Make sure to install the proper version for your computer.  If you computer has an Intel chip be sure to install the Mac Intel version.
-
-<div style="text-align:center">
-<img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/IGV_mac_1.png" height="400px" align="center">
-</div>
-
-If you are not sure if your computer has a Intel or Apple Silicon processor click on the Apple menu and select _About this Mac_.  
-
-<img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/IGV_mac_2.png">
-
-<img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/IGV_mac_3.png" height="300px">
-
-In the dialog, if the processor name contains the word "Intel" then it's an Intel chip.  If the processor name starts with Apple and has an M number, then it is Apple Silicon.
-
-## Introduction to RNAseq
+## RNA-seq analysis
 
 Setup a SSH client and UIC Duo 2 factor authentication.  _ONLINE users_ will also need to setup the UIC VPN.  Instructions can be found under  [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
 
@@ -161,70 +142,24 @@ library(ggplot2)
 library(ggrepel)
 ```
 
-## Introduction to Metagenomics
+## NGS Applications in Genomics 
 
 Setup a SSH client and UIC Duo 2 factor authentication.  _ONLINE users_ will also need to setup the UIC VPN.  Instructions can be found under  [Introduction to Linux/HPC](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-linuxhpc)
 
-Install R, Rstudio, and Rtools.  Instructions can be found under  [Introduction to R](https://github.com/uic-ric/workshop-data/wiki/Summer#introduction-to-r)
+Also install the Integrative Genomics Viewer (IGV) prior to the workshop day.  The following link has information for installing on macOS, Windows and Linux platforms.  Choose the option for your operating system and follow the instructions given on this site.
 
-In addition to the above requirements, also install the R packages `edgeR`, `ComplexHeatmap`, `biomformat` and `vegan` prior to the workshop day. 
+https://igv.org/doc/desktop/#DownloadPage/
 
-To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to ``Update all/some/none [a/s/n]:`` respond with ``n``.
+**NOTE FOR MAC USERS**.  The "default" installation button for IGV will appear as the Apple chip, a.k.a Apple Silicon.  Make sure to install the proper version for your computer.  If you computer has an Intel chip be sure to install the Mac Intel version.
 
-1. If you have not already done so, install BiocManager for Bioconductor tools.
+<div style="text-align:center">
+<img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/IGV_mac_1.png" height="400px" align="center">
+</div>
 
-```R
-if ( ! requireNamespace("BiocManager", quietly = TRUE) ) 
-  install.packages("BiocManager")
-```
+If you are not sure if your computer has a Intel or Apple Silicon processor click on the Apple menu and select _About this Mac_.  
 
-2.  Install edgeR, ComplexHeatmap, and biomformat from Bioconductor
+<img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/IGV_mac_2.png">
 
-```R
-BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat"), update=F)
-```
+<img src="https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/IGV_mac_3.png" height="300px">
 
-3. Install vegan from CRAN.
-
-```R
-install.packages("vegan")
-```
-
-4. Check installations. Try to load each package to confirm that the installation was successful:
-
-```R 
-
-library(ComplexHeatmap)
-library(biomformat)
-library(edgeR)
-library(vegan)
-
-```
-
-### Take-home and Optional Exercises
-
-There are a number of "Take-home" or optional exercises included in the _Introduction to Metagenomics_ workshop.  If you wish to run these exercises you will need to install the packages `dplyr`, `tidyr`, `KEGGREST`, `ANCOMBC`, and `mia`.
-
-**NOTE**: Installing these packages is _**OPTIONAL**_ and not required for the _Introduction to Metagenomics_ workshop.
-
-1. Install `dplyr` and `tidyr` from CRAN.
-
-```R
-install.packages("dplyr")
-install.packages("tidyr")
-```
-
-2.  Install `KEGGREST`, `ANCOMBC`, and `mia` from Bioconductor
-
-```R
-BiocManager::install(c("KEGGREST", "ANCOMBC", "mia"), update=F)
-```
-
-3. Check installations. Try to load each package to confirm that the installation was successful:
-
-```R 
-library(dplyr)
-library(tidyr)
-library(KEGGREST)
-library(ANCOMBC)
-```
+In the dialog, if the processor name contains the word "Intel" then it's an Intel chip.  If the processor name starts with Apple and has an M number, then it is Apple Silicon.
