@@ -7,7 +7,7 @@
 2. Linux and High-Performance Computing
 3. Bioinformatics in Python
 4. RNA-seq analysis (prerequisite: R and Linux/HPC)
-5. NGS Applications in Genomics (prerequisite: R and Linux/HPC)
+5. NGS Applications in Genomics (prerequisite: Linux/HPC)
 
 ## Prerequisites
 
@@ -103,6 +103,15 @@ Also, make sure to have your chosen 2FA device with you on the workshop days.
 
 
 ## Bioinformatics in Python
+
+### UIC VPN (_ONLINE Users ONLY_)
+
+Remote users will need to use the UIC VPN to access the OpenOnDemand system, where we will build and run Jupyter notebooks.  For instructions on how to setup and use the UIC VPN please visit https://help.uillinois.edu/TDClient/37/uic/KB/ArticleDet?ID=974
+
+### Setup 2 factor authentication
+
+Make sure to enable Duo 2 factor authentication (2FA) for your account (https://verify.uillinois.edu).  
+Also, make sure to have your chosen 2FA device with you on the workshop days. 
 
 ## RNA-seq analysis
 
