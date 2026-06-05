@@ -3,11 +3,11 @@
 # General Information
 
 ## Workshop days
-1. R Essentials for Data Analysis
-2. Linux and High-Performance Computing
-3. Bioinformatics in Python
-4. RNA-seq analysis (prerequisite: R and Linux/HPC)
-5. NGS Applications in Genomics (prerequisite: Linux/HPC)
+1. [R Essentials for Data Analysis](#introduction-to-r)
+2. [Linux and High-Performance Computing](#introduction-to-linuxhpc)
+3. [Bioinformatics in Python](#bioinformatics-in-python)
+4. [RNA-seq analysis](#introduction-to-rnaseq) (prerequisite: R and Linux/HPC)
+5. [NGS Applications in Genomics](#introduction-to-ngs) (prerequisite: Linux/HPC)
 
 ## Prerequisites
 
