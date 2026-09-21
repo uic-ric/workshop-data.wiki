@@ -179,21 +179,6 @@ library(tidyr)
 library(ComplexHeatmap)
 ```
 
-### GenePattern registration
-
-1. Open a web browser and navigate to https://cloud.genepattern.org/gp/pages/registerUser.jsf
-2. Fill out the registration form
-   * Enter a username that you will use to login
-   * Create a password for your account
-   * Fill in your email address
-   * You can unselect _Add me to the GenePattern users mailing list_ to opt-out of the email list.
-   * Click “I’m not a robot”
-3. Click **Create My Account**
-
-[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/GenePattern_Registration.png|width=500px]] 
-
-The GenePattern will then create your account and will open the GenePattern web application. There is not additional steps you need to take and you can close your web browser.
-
 ### MSigDB registration
 
 1. Open a web browser and navigate to https://www.gsea-msigdb.org/gsea/register.jsp
