@@ -16,23 +16,24 @@ Single cell transcriptome quantification, quality control, normalization, and cl
 expression and composition. Evaluating the robustness of results, and putative cell type identification. Integration of scRNA-seq with VDJ or feature profiling data, as well as trajectory analysis, will also be covered.
 5.  **[Machine Learning](#Machine-Learning)**:<br>
 Strategies for feature selection from -omics and clinical data sets, review of classification algorithms (e.g., Random Forest, Neural Net), machine learning model training, model evaluation (ROC/AUC, precision-recall, confusion matrix), and model interpretation for machine learning applications in -omics data sets.
+6. **[AI Applications in Bioinformatics](#AI-Bioinformatics)**:<br> Overview of large language model fundamentals and agentic workflows, prompt engineering strategies, and practical applications in code development, documentation, hypothesis generation, and literature review, alongside a discussion of ethical considerations and emerging domain-specific models (e.g., protein and genomic foundation models) for -omics data.
+
+**[Topics Review Day](#Topic-Review-Day)**:<br>  Each week, registered workshop participants in that week’s workshop will be invited to meet with the RIC on Friday for any additional questions on the material presented and to discuss applications of the topic in their own research. This will be a drop-in session (Virtual or In-person) without a formal teaching component to permit open-ended discussions. We will ask that participants sign up for specific time slots.
 
 
 ## Prerequisites
 
-Adv EdgeR, Pathway, scRNA-seq and Machine Learning  workshop days (days 2-5) assume knowledge and skills that will be covered in R workshop day (day 1). Registration for these pre-requisite days is strongly recommended unless the attendee is very confident in their abilities. If an attendee opts out of pre-requisite workshop days, then they assume full responsibility for the level of skill required for the later workshop days.
+Adv EdgeR, Pathway, scRNA-seq, Machine Learning workshop and AI Applications in Bioinformatics days assume knowledge and skills that will be covered in R workshop day (day 1). Registration for these pre-requisite days is strongly recommended unless the attendee is very confident in their abilities. If an attendee opts out of pre-requisite workshop days, then they assume full responsibility for the level of skill required for the later workshop days.
 
 **_If an attendee opts out of prerequisite workshop day(s), they assume full responsibility for the level of skill required for the later workshop days. No refunds, discounts, or supplementary lessons will be given._**
 
 ## Venue(s)
 
-* **IN PERSON**. Molecular Biology Research Building (MBRB) at [900 S. Ashland Ave.](https://goo.gl/maps/svXEiJJZEHhm5i396), Rm 1152. NOTE: Light refreshments and lunch will be provided to in-person participants. _Note for non-UIC registrants:_ The closest public parking lot is the Paulina Street garage, 915 S Paulina. The Pink Line Polk stop is also nearby.
+* **IN PERSON**. Molecular Biology Research Building (MBRB) at [900 S. Ashland Ave.](https://goo.gl/maps/svXEiJJZEHhm5i396), Rm 1152/Rm 1009. _Note for non-UIC registrants:_ The closest public parking lot is the Paulina Street garage, 915 S Paulina. The Pink Line Polk stop is also nearby.
 
 * **ONLINE**.  Details, i.e. URL and access codes, for the online workshop, will be provided approximately 1 week before each workshop day.
 
-**Food:**  Light refreshments and lunch will be provided to in-person participants.  We recommended coming in at least 15 minutes early. Refreshments will be served starting at 8:30 AM.  No food and drinks are allowed in the instruction room - so please come early.
-
-**Time:** Sessions begin promptly at 9 a.m. and end at 4:45 p.m. 
+**Time:** Sessions begin promptly at 1 p.m. and end at 4:45 p.m. 
 
 **Zoom Registration:** _**For ONLINE participants only**_. You will have to register for each workshop separately. Zoom registration details will be sent to all the attendees prior to the workshop. Also, be sure to read our [Tips for Online workshops](https://github.com/uic-ric/workshop-data/wiki/Tips-for-Online-workshops).
 
@@ -376,9 +377,7 @@ library(tidyverse)
 ### Complimentary IPA Analysis - Workshop
 [Flyer](https://uofi.box.com/s/eea84n36ca909bu6s7kmgf2umznvlrew)
 
-The Research Informatics Core at UIC will be hosting a FREE Introduction to Ingenuity Pathway Analysis workshop, presented by a Qiagen IPA representative, on Thursday, November 13,  from 9 a.m. to 1 p.m. This will provide a deeper look into the functionality of IPA to complement the above pathway analysis workshop. **This event is free and will be held in person/virtually. Registration is Required**. To register, please visit [go.uic.edu/ipaworkshop](http://go.uic.edu/ipaworkshop).
-
-More information about each IPA Workshop Session can be found on the registration page [go.uic.edu/ipaworkshop](http://go.uic.edu/ipaworkshop)
+The Research Informatics Core at UIC will host a FREE Introduction to Ingenuity Pathway Analysis (IPA) Workshop, presented by a Qiagen IPA representative, on Thursday, October 29, from 9:30 a.m. to 2:30 p.m. This workshop will provide a deeper look into the functionality of IPA and complement the pathway analysis workshop. Attendance is free; however, registration is required. Complimentary lunch will be provided for registered participants. **This workshop will be offered in person only**. To register, please visit [go.uic.edu/ipaworkshop] (http://go.uic.edu/ipaworkshop).
 
 
 
