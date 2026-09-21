@@ -23,7 +23,7 @@ Strategies for feature selection from -omics and clinical data sets, review of c
 
 ## Prerequisites
 
-Adv EdgeR, Pathway, scRNA-seq, Machine Learning workshop and AI Applications in Bioinformatics days assume knowledge and skills that will be covered in R workshop day (day 1). Registration for these pre-requisite days is strongly recommended unless the attendee is very confident in their abilities. If an attendee opts out of pre-requisite workshop days, then they assume full responsibility for the level of skill required for the later workshop days.
+The Advanced Statistics in edgeR, Pathway Analysis, Single Cell RNA-seq, Machine Learning, and AI Applications in Bioinformatics days assume knowledge and skills that will be covered during the R workshop days (days 1). Registration for these prerequisite days is strongly recommended unless the attendee is very confident in their abilities. If an attendee opts out of prerequisite workshop days, then they assume full responsibility for the level of skill required for the later workshop days.
 
 **_If an attendee opts out of prerequisite workshop day(s), they assume full responsibility for the level of skill required for the later workshop days. No refunds, discounts, or supplementary lessons will be given._**
 
