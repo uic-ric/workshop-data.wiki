@@ -141,7 +141,7 @@ library(circlize)
 library(biomaRt)
 library(ggplot2)
 ```
-## Pathway Analysis
+## Pathway Enrichment
 
 ### Install R, RStudio, Rtools and important R packages
 
@@ -156,15 +156,16 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
   install.packages("BiocManager")
 ```
 
-2. Install ggplot2, circlize, and tidyr from CRAN.
+2. Install ggplot2, circlize, tidyr, and scales from CRAN.
 
 ```R
 install.packages('ggplot2')
 install.packages('circlize')
 install.packages('tidyr')
+install.packages('scales')
 ```
 
-3. Install ComplexHeatmapfrom Bioconductor:
+3. Install ComplexHeatmap from Bioconductor:
 
 ```R
 BiocManager::install("ComplexHeatmap", update=F)
@@ -176,6 +177,7 @@ BiocManager::install("ComplexHeatmap", update=F)
 library(ggplot2)
 library(circlize)
 library(tidyr)
+library(scales)
 library(ComplexHeatmap)
 ```
 
