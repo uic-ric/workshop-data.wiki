@@ -8,7 +8,7 @@
 Learn the RStudio interface and programming language, including data types, basic programming, reading and writing data, installing packages, and basic statistics. The workshop also covers data manipulation and programming, plotting with ggplot2, and additional statistical tests, including summary statistics, parametric and non-parametric tests, and multiple regression.
 2.  **[Advanced Statistics in edgeR](#Advanced-Statistics-in-edgeR)**:<br>
 Learn how to run pairwise, multi-group,and multi-factor statistics (e.g. one-way or two-way ANOVA, repeated measures), and batch effect corrections, in edgeR. Practice visualizing results in PCA plots and heatmaps. Applicable to RNA-seq, ChIP-seq, ATAC-seq, bisulfite-seq, and metagenomics. 
-3.  **[Pathway Analysis](#Pathway-Analysis)**:<br>
+3.  **[Pathway Enrichment](#Pathway-Enrichment)**:<br>
 Review and discussion of databases, statistical methods, and tools available for pathway analysis, including Gene
 Ontology, KEGG, MSigDB/GSEA, and Ingenuity Pathway Analysis (IPA). Network analysis and visualizations discussed as well.
 4.  **[Single Cell RNA-seq](#Single-Cell-RNA-seq)**:<br>
