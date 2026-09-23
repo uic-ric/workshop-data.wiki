@@ -191,6 +191,13 @@ library(ComplexHeatmap)
 
 [[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/MSigDB_Registration.png|width=500px]]
 
+### GSEA application installation
+
+Visit the Broad Institute GSEA download page https://www.gsea-msigdb.org/gsea/downloads.jsp
+Log in with your email and then download and install the appropriate build
+
+[[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/gsea_local_download.png|width=500px]]
+
 ## Single Cell RNA-seq
 
 Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis).
