@@ -16,7 +16,9 @@ Single cell transcriptome quantification, quality control, normalization, and cl
 expression and composition. Evaluating the robustness of results, and putative cell type identification. Integration of scRNA-seq with VDJ or feature profiling data, as well as trajectory analysis, will also be covered.
 5.  **[Machine Learning](#Machine-Learning)**:<br>
 Strategies for feature selection from -omics and clinical data sets, review of classification algorithms (e.g., Random Forest, Neural Net), machine learning model training, model evaluation (ROC/AUC, precision-recall, confusion matrix), and model interpretation for machine learning applications in -omics data sets.
-6. **[AI Applications in Bioinformatics](#AI-Bioinformatics)**:<br> Overview of large language model fundamentals and agentic workflows, prompt engineering strategies, and practical applications in code development, documentation, hypothesis generation, and literature review, alongside a discussion of ethical considerations and emerging domain-specific models (e.g., protein and genomic foundation models) for -omics data.
+6. **[Metagenomics](#Metagenomics)**:<br>
+Overview of amplicon and shotgun approaches and a discussion of the pros and cons of each. Statistical analysis, such as alpha and beta diversity, and a comparison of taxonomic and functional quantitation.
+7. **[AI Applications in Bioinformatics](#AI-Bioinformatics)**:<br> Overview of large language model fundamentals and agentic workflows, prompt engineering strategies, and practical applications in code development, documentation, hypothesis generation, and literature review, alongside a discussion of ethical considerations and emerging domain-specific models (e.g., protein and genomic foundation models) for -omics data.
 
 **[Topics Review Day](#Topic-Review-Day)**:<br>  Each week, registered workshop participants in that week’s workshop will be invited to meet with the RIC on Friday for any additional questions on the material presented and to discuss applications of the topic in their own research. This will be a drop-in session (Virtual or In-person) without a formal teaching component to permit open-ended discussions. We will ask that participants sign up for specific time slots.
 
@@ -369,7 +371,75 @@ library(TCGAretriever)
 library(tidyverse)
 ```
 
-### Complimentary IPA Analysis - Workshop
+## Metagenomics
+
+Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis)
+
+In addition to the above requirements, also install the R packages `edgeR`, `ComplexHeatmap`, `biomformat` and `vegan` prior to the workshop day. 
+
+To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to ``Update all/some/none [a/s/n]:`` respond with ``n``.
+
+1. If you have not already done so, install BiocManager for Bioconductor tools.
+
+```R
+if ( ! requireNamespace("BiocManager", quietly = TRUE) ) 
+  install.packages("BiocManager")
+```
+
+2.  Install edgeR, ComplexHeatmap, and biomformat from Bioconductor
+
+```R
+BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat"), update=F)
+```
+
+3. Install vegan from CRAN.
+
+```R
+install.packages("vegan")
+```
+
+4. Check installations. Try to load each package to confirm that the installation was successful:
+
+```R 
+
+library(ComplexHeatmap)
+library(biomformat)
+library(edgeR)
+library(vegan)
+
+```
+
+### Take-home and Optional Exercises
+
+There are a number of "Take-home" or optional exercises included in the _Introduction to Metagenomics_ workshop.  If you wish to run these exercises you will need to install the packages `dplyr`, `tidyr`, `KEGGREST`, `ANCOMBC`, and `mia`.
+
+
+**NOTE**: Installing these packages is _**OPTIONAL**_ and not required for the _Introduction to Metagenomics_ workshop.
+
+1. Install `dplyr` and `tidyr` from CRAN.
+
+```R
+install.packages("dplyr")
+install.packages("tidyr")
+```
+
+2.  Install `KEGGREST`, `ANCOMBC`, and `mia` from Bioconductor
+
+```R
+BiocManager::install(c("KEGGREST", "ANCOMBC", "mia"), update=F)
+```
+
+3. Check installations. Try to load each package to confirm that the installation was successful:
+
+```R 
+library(dplyr)
+library(tidyr)
+library(KEGGREST)
+library(ANCOMBC)
+library(mia)
+```
+
+## Complimentary IPA Analysis - Workshop
 [Flyer](https://uofi.box.com/s/eea84n36ca909bu6s7kmgf2umznvlrew)
 
 The Research Informatics Core at UIC will host a FREE Introduction to Ingenuity Pathway Analysis (IPA) Workshop, presented by a Qiagen IPA representative, on Thursday, October 29, from 9:30 a.m. to 2:30 p.m. This workshop will provide a deeper look into the functionality of IPA and complement the pathway analysis workshop. Attendance is free; however, registration is required. Complimentary lunch will be provided for registered participants. **This workshop will be offered in person only**. To register, please visit [go.uic.edu/ipaworkshop] (http://go.uic.edu/ipaworkshop).
