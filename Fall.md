@@ -10,7 +10,7 @@ Learn the RStudio interface and programming language, including data types, basi
 Learn how to run pairwise, multi-group,and multi-factor statistics (e.g. one-way or two-way ANOVA, repeated measures), and batch effect corrections, in edgeR. Practice visualizing results in PCA plots and heatmaps. Applicable to RNA-seq, ChIP-seq, ATAC-seq, bisulfite-seq, and metagenomics. 
 3.  **[Pathway Enrichment](#Pathway-Enrichment)**:<br>
 Review and discussion of databases, statistical methods, and tools available for pathway analysis, including Gene
-Ontology, KEGG, MSigDB/GSEA, and [Ingenuity Pathway Analysis](#Complimentary-IPA-Analysis---Workshop). Network analysis and visualizations discussed as well.
+Ontology, KEGG, MSigDB/GSEA, and [Ingenuity Pathway Analysis (IPA)](#Complimentary-IPA-Analysis---Workshop). Network analysis and visualizations discussed as well.
 4.  **[Single Cell RNA-seq](#Single-Cell-RNA-seq)**:<br>
 Single cell transcriptome quantification, quality control, normalization, and clustering. Statistical tests for differential
 expression and composition. Evaluating the robustness of results, and putative cell type identification. Integration of scRNA-seq with VDJ or feature profiling data, as well as trajectory analysis, will also be covered.
