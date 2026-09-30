@@ -10,7 +10,7 @@ Learn the RStudio interface and programming language, including data types, basi
 Learn how to run pairwise, multi-group,and multi-factor statistics (e.g. one-way or two-way ANOVA, repeated measures), and batch effect corrections, in edgeR. Practice visualizing results in PCA plots and heatmaps. Applicable to RNA-seq, ChIP-seq, ATAC-seq, bisulfite-seq, and metagenomics. 
 3.  **[Pathway Enrichment](#Pathway-Enrichment)**:<br>
 Review and discussion of databases, statistical methods, and tools available for pathway analysis, including Gene
-Ontology, KEGG, MSigDB/GSEA, and Ingenuity Pathway Analysis (IPA). Network analysis and visualizations discussed as well.
+Ontology, KEGG, MSigDB/GSEA, and [Ingenuity Pathway Analysis](#Complimentary-IPA-Analysis---Workshop). Network analysis and visualizations discussed as well.
 4.  **[Single Cell RNA-seq](#Single-Cell-RNA-seq)**:<br>
 Single cell transcriptome quantification, quality control, normalization, and clustering. Statistical tests for differential
 expression and composition. Evaluating the robustness of results, and putative cell type identification. Integration of scRNA-seq with VDJ or feature profiling data, as well as trajectory analysis, will also be covered.
@@ -200,6 +200,13 @@ library(ComplexHeatmap)
 3. Download and install the appropriate build
 
 [[https://github.com/uic-ric/uic-ric.github.io/blob/main/wiki_images/gsea_local_download.png|width=500px]]
+
+
+## Complimentary IPA Analysis - Workshop
+[Flyer](https://uofi.box.com/s/c1itft1m1zueerpns1qgnfta9ttulrwo)
+
+The Research Informatics Core at UIC will host a FREE Introduction to Ingenuity Pathway Analysis (IPA) Workshop, presented by a Qiagen IPA representative, on Thursday, October 29, from 9:30 a.m. to 2:30 p.m. This workshop will provide a deeper look into the functionality of IPA and complement the pathway analysis workshop. Attendance is free; however, registration is required. Complimentary lunch will be provided for registered participants. **This workshop will be offered in person only**. To register, please visit [go.uic.edu/ipaworkshop] (http://go.uic.edu/ipaworkshop).
+
 
 ## Single Cell RNA-seq
 
@@ -460,11 +467,4 @@ install.packages("tidyverse")
 library(ggplot2)
 library(tidyverse)
 ```
-
-## Complimentary IPA Analysis - Workshop
-[Flyer](https://uofi.box.com/s/c1itft1m1zueerpns1qgnfta9ttulrwo)
-
-The Research Informatics Core at UIC will host a FREE Introduction to Ingenuity Pathway Analysis (IPA) Workshop, presented by a Qiagen IPA representative, on Thursday, October 29, from 9:30 a.m. to 2:30 p.m. This workshop will provide a deeper look into the functionality of IPA and complement the pathway analysis workshop. Attendance is free; however, registration is required. Complimentary lunch will be provided for registered participants. **This workshop will be offered in person only**. To register, please visit [go.uic.edu/ipaworkshop] (http://go.uic.edu/ipaworkshop).
-
-
 
