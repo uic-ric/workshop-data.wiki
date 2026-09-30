@@ -439,6 +439,28 @@ library(ANCOMBC)
 library(mia)
 ```
 
+## AI-Bioinformatics
+
+We will utilize Large Language Models (LLM) to do exercises in this class. The choice of LLM to use is yours. Some of the exercises will generate R code that you could test on your own system. You will need to install R and additional libraries if you wish to test this code yourself.
+
+Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis)
+
+In addition to the above requirements, also install the R packages `ggplot2`, and `tidyverse` prior to the workshop day. 
+
+1. Install packages from CRAN
+
+```R
+install.packages("ggplot2")
+install.packages("tidyverse")
+```
+
+2. Check installations. Try to load each package to confirm that the installation was successful:
+
+```R 
+library(ggplot2)
+library(tidyverse)
+```
+
 ## Complimentary IPA Analysis - Workshop
 [Flyer](https://uofi.box.com/s/c1itft1m1zueerpns1qgnfta9ttulrwo)
 
