@@ -418,7 +418,7 @@ library(vegan)
 
 ### Take-home and Optional Exercises
 
-There are a number of "Take-home" or optional exercises included in the _Introduction to Metagenomics_ workshop.  If you wish to run these exercises you will need to install the packages `dplyr`, `tidyr`, `KEGGREST`, `ANCOMBC`, and `mia`.
+There are a number of "Take-home" or optional exercises included in the _Introduction to Metagenomics_ workshop.  If you wish to run these exercises you will need to install the packages `dplyr`, `tidyr`, `KEGGREST`, `ANCOMBC`, `phyloseq`, and `microbiome`.
 
 
 **NOTE**: Installing these packages is _**OPTIONAL**_ and not required for the _Introduction to Metagenomics_ workshop.
@@ -430,10 +430,10 @@ install.packages("dplyr")
 install.packages("tidyr")
 ```
 
-2.  Install `KEGGREST`, `ANCOMBC`, and `mia` from Bioconductor
+2.  Install `KEGGREST`, `ANCOMBC`, `microbiome` and `phyloseq` from Bioconductor
 
 ```R
-BiocManager::install(c("KEGGREST", "ANCOMBC", "mia"), update=F)
+BiocManager::install(c("KEGGREST", "ANCOMBC", "microbiome", "phyloseq"), update=F)
 ```
 
 3. Check installations. Try to load each package to confirm that the installation was successful:
@@ -443,7 +443,8 @@ library(dplyr)
 library(tidyr)
 library(KEGGREST)
 library(ANCOMBC)
-library(mia)
+library(microbiome)
+library(phyloseq)
 ```
 
 ## AI-Bioinformatics
