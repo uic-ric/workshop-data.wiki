@@ -399,7 +399,7 @@ if ( ! requireNamespace("BiocManager", quietly = TRUE) )
 BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat"), update=F)
 ```
 
-3. Install vegan from CRAN.
+3. Install vegan, dplyr, tidyr, ggplot2 from CRAN.
 
 ```R
 install.packages(c("vegan", "dplyr", "tidyr", "ggplot2"))
@@ -420,7 +420,7 @@ library(ggplot2)
 
 ### Take-home and Optional Exercises
 
-There are a number of "Take-home" or optional exercises included in the _Introduction to Metagenomics_ workshop.  If you wish to run these exercises you will need to install the packages `dplyr`, `tidyr`, `KEGGREST`, `ANCOMBC`, `phyloseq`, and `microbiome`.
+There are a number of "Take-home" or optional exercises included in the _Introduction to Metagenomics_ workshop.  If you wish to run these exercises you will need to install the packages `KEGGREST`, `ANCOMBC`, `phyloseq`, and `microbiome`.
 
 
 **NOTE**: Installing these packages is _**OPTIONAL**_ and not required for the _Introduction to Metagenomics_ workshop.
