@@ -382,7 +382,7 @@ library(tidyverse)
 
 Install R, Rstudio, and Rtools.  Instructions can be found under [R Essentials for Data Analysis](#R-Essentials-for-Data-Analysis)
 
-In addition to the above requirements, also install the R packages `edgeR`, `ComplexHeatmap`, `biomformat` and `vegan` prior to the workshop day. 
+In addition to the above requirements, also install the R packages `dplyr`, `tidyr`, `ggplot2`, `edgeR`, `ComplexHeatmap`, `biomformat` and `vegan` prior to the workshop day. 
 
 To install these packages, open an RStudio session and in the Console window, in the bottom left of RStudio, type the following commands.  If the installation process asks you to ``Update all/some/none [a/s/n]:`` respond with ``n``.
 
@@ -402,7 +402,7 @@ BiocManager::install(c("edgeR", "ComplexHeatmap","biomformat"), update=F)
 3. Install vegan from CRAN.
 
 ```R
-install.packages("vegan")
+install.packages(c("vegan", "dplyr", "tidyr", "ggplot2"))
 ```
 
 4. Check installations. Try to load each package to confirm that the installation was successful:
@@ -413,7 +413,9 @@ library(ComplexHeatmap)
 library(biomformat)
 library(edgeR)
 library(vegan)
-
+library(dplyr)
+library(tidyr)
+library(ggplot2)
 ```
 
 ### Take-home and Optional Exercises
@@ -423,24 +425,15 @@ There are a number of "Take-home" or optional exercises included in the _Introdu
 
 **NOTE**: Installing these packages is _**OPTIONAL**_ and not required for the _Introduction to Metagenomics_ workshop.
 
-1. Install `dplyr` and `tidyr` from CRAN.
-
-```R
-install.packages("dplyr")
-install.packages("tidyr")
-```
-
-2.  Install `KEGGREST`, `ANCOMBC`, `microbiome` and `phyloseq` from Bioconductor
+1.  Install `KEGGREST`, `ANCOMBC`, `microbiome` and `phyloseq` from Bioconductor
 
 ```R
 BiocManager::install(c("KEGGREST", "ANCOMBC", "microbiome", "phyloseq"), update=F)
 ```
 
-3. Check installations. Try to load each package to confirm that the installation was successful:
+2. Check installations. Try to load each package to confirm that the installation was successful:
 
 ```R 
-library(dplyr)
-library(tidyr)
 library(KEGGREST)
 library(ANCOMBC)
 library(microbiome)
