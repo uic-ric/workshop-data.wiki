@@ -54,7 +54,8 @@ The following are links to installation instructions for R.  We will be using v4
 
 * Windows: https://cran.rstudio.com/bin/windows/base/    
 * MacOS: https://cran.rstudio.com/bin/macosx/
-    * Note for **Mac M1/M2/M3 users**: we still recommend installing the Intel build of R, which will run fine through Rosetta. You will likely have more success installing packages with this build. Use the link under **For older Intel Macs**.
+    * Note for **Mac users**: Check whether your computer has an Arm chip (install **arm64** R) or an Intel chip (install **x86_64** R). Mac Arm chips debuted in 2020, and all Mac computers sold since June 2023 are Arm.
+    * To check on your computer: Click the Apple menu (top left) and choose _About This Mac_, and look at what it says for "Chip". Apple M1, M2, M3, M4, M5, or A18 Pro are all Arm chips. Intel chips may include Intel Core i5 or Intel Core i7.
 * Linux: It is recommended to install via the package management system for your OS.  If you have any questions, send an email to cribioinfo@uic.edu.
 
 If you have an older version of R installed on your laptop please update to v4.  Instructions on updating R can be found at https://uic-ric.github.io/workshop/updateR.html
